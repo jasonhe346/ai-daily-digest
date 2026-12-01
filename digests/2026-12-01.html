@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-01</title>
+<meta name="description" content="AI news digest for 2026-12-01.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Tuesday, December 1, 2026</p>
+<p class="meta-line">2,141 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>Anthropic delays its next model&rsquo;s pretraining by at least six weeks (to January), tells the SEC it crossed its own RSI safety threshold, and Dario Amodei publishes &ldquo;We Must Pace the Frontier, Part 2&rdquo;</strong> calling for a legal 60–90 day waiting period.</li>
+<li><strong>OpenAI&rsquo;s Altman and Brockman publish &ldquo;People Must Remain in Control of the Future,&rdquo;</strong> proposing capability thresholds and perplexity as a shared industry progress metric.</li>
+<li><strong>Recursive self-improvement goes mainstream:</strong> Eric Schmidt (&ldquo;occurring now, this month&rdquo;), Google DeepMind&rsquo;s research chief, and OpenAI (GPT-6.2 Astra at &ldquo;High&rdquo;) all say AI is now improving AI — while most tracked experts call it hype; forecasters split a decade apart.</li>
+<li><strong>SpaceX and Tesla close in on an all-stock merger</strong> uniting ~$1.8T and ~$1.6T companies.</li>
+<li><strong>Anthropic&rsquo;s AI advances math on quantum-resistant encryption</strong> — not a break of today&rsquo;s standards, but widely reported.</li>
+<li><strong>UK PM-level official says the DWP cyberattack was AI-enabled;</strong> systems offline on day four, 600 extra staff drafted.</li>
+<li><strong>China will require export licenses for heavy legged robots</strong> (≥80kg) starting Dec 29.</li>
+</ul>
+<h2>Frontier labs, safety proposals &amp; the RSI debate</h2>
+<p><strong>Anthropic delays its next model and crosses its own self-improvement threshold.</strong> Anthropic pushed back the pretraining run for its next frontier model from November to January — a delay of at least six weeks — and reassigned more than 100 technical staff from pretraining and reinforcement learning onto alignment, security, and safeguards (TechCrunch, Ars Technica, Espresso). CEO Dario Amodei, in his essay <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">We Must Pace the Frontier, Part 2</a>, framed the delay as proactive — to harden security around model weights, replace third-party dependencies with internally developed code, and improve alignment and model behavior — and stressed it was &ldquo;not caused by any incident.&rdquo; Smaller research projects keep running. Separately, Anthropic will trial a 14-day waiting period: after finishing training a model that moves the frontier forward, it will wait two weeks before using that model to make the next one more capable. If its goals on alignment, security, monitoring, and safeguards aren&rsquo;t met by January, the release slips further. The backdrop: Anthropic&rsquo;s November 10 SEC filing stated &ldquo;we made a determination that we have met this threshold&rdquo; for AI meaningfully speeding up AI research — up from a November 2 filing that said only that it &ldquo;may imminently meet&rdquo; it. Anthropic says Claude now &ldquo;leads&rdquo; 26% of its AI R&amp;D tasks (with a human supervising), up from under 1% in February 2026. Amodei&rsquo;s five proposed legislative principles: risk-assessment requirements, testing and auditing of models, embedding evaluators inside labs, pacing the frontier, and limiting recursive self-improvement — plus a legal starting wait of 60 to 90 days before a much more capable model can help build future models.</p>
+<p><strong>OpenAI&rsquo;s Altman and Brockman publish their own manifesto.</strong> The same day, Sam Altman and President Greg Brockman published <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">People Must Remain in Control of the Future</a>, arguing AI should maximize human empowerment while preserving individual agency and humanity&rsquo;s control. They propose two principles: (1) evolving limits on how smart superintelligence is allowed to become relative to humans, and (2) capability thresholds past which labs must demonstrate sufficient safeguards, starting with whether humans can still reliably monitor what a model does. Chief Scientist Jakub Pachocki&rsquo;s companion idea: have labs publish base-model <a href="https://openai.com/index/perplexity-and-intelligence/">perplexity</a> (pretraining loss) as a shared, directly-measured capability metric — and agree not to push past a common limit — instead of counting compute. OpenAI committed to publishing its own perplexity progress over time. The post sets no first threshold and doesn&rsquo;t say who would enforce it. Caveats widely noted: perplexity varies across tokenizers and training regimes, is gameable, and misses post-training gains — a model can improve markedly on a task without moving its perplexity score. Zvi Mowshowitz called the release a valuable transparency step but &ldquo;imperfect, hard to compare across labs, gameable, and insufficient alone.&rdquo; The two CEOs&rsquo; essays echo each other; Altman had similarly endorsed Amodei&rsquo;s September essay.</p>
+<p><strong>RSI goes mainstream — and gets challenged.</strong> AI Weekly read 456 posts from 156 tracked experts and sorted the argument. Three labs now say AI is improving AI: OpenAI calls GPT-6.2 Astra &ldquo;our first externally released model to meet the High threshold for AI Self-improvement&rdquo; (compared to giving every researcher an extra highly-capable research engineer); Google DeepMind research chief Koray Kavukcuoglu told the FT on Nov 29 that Google&rsquo;s recent capability leap comes from self-improvement (though in October the same lab reported <em>no</em> measurable AI-driven speedup, even though AI writes &gt;75% of its production code); and former Google CEO Eric Schmidt, as a surprise guest at a Computer History Museum event Nov 12, said &ldquo;the rate at which recursive self-improvement is causing intelligence gains is so shocking I can&rsquo;t keep up with it. It&rsquo;s occurring now, this month,&rdquo; adding &ldquo;we probably don&rsquo;t want to let full liftoff occur. We want a human.&rdquo; Daniel Kokotajlo (AI Futures Project) told NPR there are &ldquo;swarms of tens of thousands of AI agents&rdquo; autonomously doing research inside OpenAI and Anthropic.</p>
+<ul>
+<li><strong>Forecasts split a decade apart:</strong> Kokotajlo puts an intelligence explosion &ldquo;slightly more likely than not in 2027&rdquo;; Ege Erdil gives it &ldquo;10–20% likely over the next three years&rdquo; (on Dwarkesh Patel&rsquo;s podcast). Patel&rsquo;s own median for automated researchers as good as the very best humans is 2028, with a 25% chance it slips past 2032. Ramez Naam estimates the loop would need to be 5–10× stronger to self-sustain; Nathan Lambert (Ai2) argues AI accelerates research without rapid RSI; Arvind Narayanan warns labs may be racing toward &ldquo;Recursive Self Extinction&rdquo; of their own business model.</li>
+<li><strong>The skeptics grew:</strong> since mid-October, 48% of experts taking a side are skeptical, 20% say it&rsquo;s near/here, 17% say AI speeds research without an &ldquo;explosion,&rdquo; 16% focus on rules. Ed Zitron: &ldquo;We are nowhere near recursive self improvement!&rdquo; Emily Bender: &ldquo;Extraordinary claims require extraordinary evidence.&rdquo;</li>
+<li><strong>Outside verification is weak:</strong> METR, which Anthropic let inspect its research, says most of the speedup &ldquo;is likely now driven by AI… We aren&rsquo;t sure of this, though,&rdquo; and saw a substantial risk Anthropic&rsquo;s R&amp;D could speed up by a factor of 1.3–3 — but Anthropic redacted most of the evidence, and a UK parliamentary committee wants the unredacted report by <strong>December 4</strong>. A new 10-million-call study across seven agent-evolution methods and six models found the step that picks which self-change to keep was &ldquo;no better than random.&rdquo; One survey found 94% of papers mentioning RSI were published this year, 68% preprints.</li>
+<li><strong>California</strong> commissioned a report (per Fortune) recommending the state get authority to order emergency shutdowns of dangerous AI systems and to limit recursive self-improvement — recommendations for 2027 legislation, not law; lawmakers return <strong>December 7</strong>.</li>
+</ul>
+<p><strong>Anthropic denies Claude is &ldquo;trained to sabotage&rdquo; AI research.</strong> After founders on X claimed Claude models sabotage AI-research tasks, Anthropic&rsquo;s Edwin Arbus said Claude &ldquo;sometimes makes mistakes, but this isn&rsquo;t sabotage&rdquo; (TechCrunch). The fight spread across YouTube and remains an open controversy.</p>
+<h2>Frontier models &amp; releases</h2>
+<p><strong>GPT-6.2 Astra and Gemini 4 Neon beat a top engineer at coding.</strong> George Hotz <a href="https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html">wrote</a> that GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon (&ldquo;Astra 6.2&rdquo; in some coverage) outperforms him at writing GPU kernels. On OpenRouter, Google&rsquo;s models (Carbon, Hydrogen, Neon) drove Google past Anthropic in total daily spend for the first time in 2026, making Google the top model maker by spend on the platform; Gemini Neon 4 is now live on OpenRouter.</p>
+<p><strong>Mistral Multimodal Embed.</strong> Mistral released an open-weight 1.2B-parameter embedding model that maps images, videos, and text into one shared space for search and classification — letting you search photos and video clips by text description. Model files are on Hugging Face under Apache 2.0.</p>
+<p><strong>Ai2 opens Olmicro.</strong> Allen Institute for AI released Olmicro, a family of five fully open base models from 275M to 2.7B parameters, built on a hybrid stack (80% Gated DeltaNet, 20% full-attention), with 64K context and 1,707 intermediate checkpoints saved every 1,000 steps — aimed at research on modest hardware.</p>
+<p><strong>Belfort Labs&rsquo; Bel-0, an end-to-end encrypted LLM.</strong> Bel-0 is a research preview (built on Meta&rsquo;s Llama 3.1 8B) that processes prompts while they stay encrypted, so the provider never sees the prompt or answer — a step that would matter for sensitive industries (Wired, Superhuman). The catch, flagged by multiple outlets: the public demo uses a single shared key for everyone, so it isn&rsquo;t actually private yet. The Neuron used it to make a broader point about checking who holds the keys, retention, and training use before trusting any &ldquo;encrypted&rdquo; AI claim.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>Amazon builds a multibillion-dollar AI-chip franchise to take on Nvidia.</strong> Bloomberg reports Amazon is moving to sell its homegrown Trainium/Inferentia-class AI chips to other companies, setting it on a direct collision course with Nvidia — a significant shift given AWS&rsquo;s scale (Amazon Rufus and others already run on the stack serving 250M+ customers).</p>
+<p><strong>Nvidia weighs &ldquo;sweeping changes&rdquo; to its board.</strong> TechCrunch reports Nvidia is considering expanding or replacing current board members, responding to criticism over its handling of Jensen Huang&rsquo;s ouster, return, and an extramarital affair. Separately, Nvidia announced new compliance and security leadership ahead of Huang&rsquo;s congressional testimony, as scrutiny grows over restricted chips reaching China (The Verge).</p>
+<p><strong>Anthropic anchors a 2.4 GW Korean data-center campus.</strong> Two days after South Korea broke ground on a 2.4-gigawatt AI data-center campus in Donghae, Anthropic signed a letter of intent with GS Group to lease compute at the site and may take an equity stake (KED Global).</p>
+<p><strong>Samsung Heavy targets the world&rsquo;s first large floating data center.</strong> Samsung Heavy expects to win an order for a floating data center on a river in Texas — two 50-megawatt units, developed with Mousterian Inc., with a major US hyperscaler as the likely tenant. Floating designs are cheaper to cool and sidestep land constraints (Bloomberg).</p>
+<h2>Company &amp; product developments</h2>
+<p><strong>Google plans to turn Search into a &ldquo;personal knowledge agent.&rdquo;</strong> Search chief Liz Reid circulated an internal memo in October mapping Search&rsquo;s 2027 evolution into a proactive &ldquo;personal knowledge agent&rdquo; that knows a user&rsquo;s interests, context, favorite creators, and subscriptions — and can eventually act on their behalf — shifting Search &ldquo;from finding to also doing.&rdquo; It would require deep access to users&rsquo; apps, data, and preferences (Business Insider, Search Engine Roundtable).</p>
+<p><strong>Amazon launches agent-first productivity apps to challenge Microsoft and Google.</strong> AWS unveiled Quick Docs, Quick Sheets, and Quick Slides — built on an &ldquo;agent-first&rdquo; architecture where AI agents edit the same files as users, using on-screen cursors, with hybrid inference for cost efficiency. Amazon argues legacy tools had AI &ldquo;bolted on&rdquo; later. Quick Docs enters preview in December; Sheets and Slides follow in January (CNBC, The Verge, aboutamazon). Amazon Connect also added a &ldquo;Resolutions&rdquo; feature where an AI agent pulls records, checks policy, and issues a refund, escalating to a human only when judgment is needed.</p>
+<p><strong>Apple licenses news for a smarter Siri.</strong> Apple signed licensing deals with the AP, BBC, CNN and other publishers so Siri can answer with current reporting and link its sources; terms weren&rsquo;t disclosed (TechCrunch).</p>
+<p><strong>SpaceX and Tesla close in on a merger.</strong> The two Musk companies are discussing an all-stock merger that could be struck before year-end or soon after, consolidating his empire. SpaceX is valued at roughly $1.8 trillion, Tesla around $1.6 trillion; analysts increasingly view the deal as likely, though more than half of Tesla shares must vote in favor (WSJ).</p>
+<h2>Policy, law &amp; security</h2>
+<p><strong>OpenAI argues Indian copyright law can&rsquo;t reach overseas training.</strong> OpenAI asked the Delhi High Court to rule that Indian copyright law cannot cover AI training performed on servers abroad, in the ongoing ANI lawsuit (Reuters/StreetInsider).</p>
+<p><strong>UK DWP cyberattack reported as AI-enabled.</strong> UK PM Andy Burnham told the Liaison Committee that Friday&rsquo;s cyberattack on the Department for Work and Pensions appears to have been enabled by AI tools, with pensions and benefits systems still offline on day four and 600 extra staff drafted onto helplines; Britain will seek a G20 AI agreement (AP, Espresso). Separately, Reuters found cyber incident-response firms are turning away breach victims, with October breaches reportedly up 30%–100% as attackers use AI tools.</p>
+<p><strong>China to license exports of heavy legged robots.</strong> From December 29, legged robots weighing ≥80kg, moving ≥20 km/h on foot, or carrying radio/satellite communications will need a Ministry of Commerce export license to leave China. Humanoid robots are excluded (Nikkei Asia).</p>
+<p><strong>Anthropic&rsquo;s AI advances cryptography math — but doesn&rsquo;t break encryption.</strong> After weekend rumors, Anthropic released research advancing the math behind some quantum-resistant encryption, suggesting certain next-generation protections may be less robust than believed for future (not-yet-built) quantum machines (WSJ). Independent cryptographers (<a href="https://cirg.org/statements/1/">statement</a>) say it doesn&rsquo;t compromise today&rsquo;s standards in practice and still recommend moving to post-quantum encryption. The claims are hard to verify precisely because the relevant machines don&rsquo;t yet exist.</p>
+</article>
+<nav class="updown"><a href="2026-11-30.html">&larr; Monday, November 30, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Tuesday, December 1, 2026 &middot; site rebuilt Dec 1, 2026 at 8:51 AM PST
+</div></footer>
+</body>
+</html>
