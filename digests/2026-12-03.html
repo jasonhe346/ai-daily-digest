@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-03</title>
+<meta name="description" content="AI news digest for 2026-12-03.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Thursday, December 3, 2026</p>
+<p class="meta-line">3,260 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>Eight tech giants (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) plus NSA/CISA/ONCD urge an immediate move to post-quantum cryptography</strong> after US AI models reportedly cracked hard math problems that underpin encryption.</li>
+<li><strong>Jensen Huang, under oath, admits some Nvidia chips were diverted to China</strong>, reversing years of denials, in ~11 hours of closed-door testimony.</li>
+<li><strong>Dario Amodei (&ldquo;We Must Pace the Frontier: Part 2&rdquo;) and OpenAI&rsquo;s Altman/Brockman both publish detailed pacing-the-frontier proposals</strong>, with Anthropic delaying its next pretraining run six weeks.</li>
+<li><strong>A wave of new models</strong>: Google&rsquo;s Gemini 4 Live/Live Translate, Amazon&rsquo;s open 1.1T Ergo, Nvidia Nemotron 4, Mistral Voxtral Transcribe 3, Ai2&rsquo;s DR Tulu 2.</li>
+<li><strong>OpenAI on track to burn $45B in 2026</strong>; Character.AI auctions 21M US users&rsquo; data for $10M; CISA and Microsoft report numerous AI-driven intrusions.</li>
+<li><strong>METR, DeepMind and the California AI Safety Report converge on near-term recursive self-improvement</strong>, with AI R&amp;D time horizons doubling ~every 3.6 months.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Post-quantum cryptography alarm: AI is cracking the math behind encryption.</strong> In the day&rsquo;s biggest story, Cloudflare CEO Matthew Prince posted a warning Wednesday night — &ldquo;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it&rsquo;s a big deal. No, we can&rsquo;t give you all the details yet&rdquo; — pointing to a two-sentence joint statement in which Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all back a US government call to <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">upgrade encryption as soon as possible</a>. The same day, the White House cyber office (ONCD), the NSA and CISA <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">issued their own statement</a>: the newest US AI models have solved some previously unsolved math problems, encryption depends on certain problems staying hard, and AI companies recently disclosed discoveries that affect the security of some encryption in use today. Officials say they see no immediate, widespread threat but want upgrades to move quickly. Days earlier, Anthropic <a href="https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption">said unreleased Claude models</a> had found a theoretical way to attack the math behind two of the new post-quantum standards — no practical threat, and outside cryptographers (cirg.org) still say to upgrade, but Anthropic&rsquo;s long-term confidence in those two standards dropped. The NSA advisory warns that 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than previously thought; RSA and P-384 may be acceptable as an interim stopgap, but everyone needs to move to ML-DSA and ML-KEM as soon as possible. The emphasis is on &ldquo;crypto-agility&rdquo; (systems that can swap locks again later), and the NSA notes adversaries are already harvesting encrypted data now to decrypt later. Prince suggested &ldquo;post-AI&rdquo; may be a better name than &ldquo;post-quantum.&rdquo; Zvi Mowshowitz flags that this plausibly means closed American models having a large capabilities lead now matters a lot, and that &ldquo;anyone who is saying &lsquo;oh AI will only do [this list of things]&rsquo; is reasoning from a bad premise.&rdquo; (Related: a new Anthropic paper in which Claude reportedly built a counterexample resolving a decades-old invariant-subspace question — borrowing a reusable technique pulled from 722 AI-written math papers OpenAI dumped in October. The proof passed Lean but is not peer-reviewed, there&rsquo;s a citation dispute, and mathematician Per Enflo posted a 2023 paper claiming the opposite answer.)</p>
+<p><strong>Jensen Huang testifies; admits chips were diverted to China.</strong> Rep. Gregory Meeks (top Democrat on House Foreign Affairs) said Huang admitted under oath Tuesday that some Nvidia chips had been diverted to China — reversing years of denials, and contradicting his own prepared remarks that morning, which stated Nvidia did not sell restricted chips to known diverters. Across roughly 11 hours of closed-door testimony, Huang said he did not believe Alice Huang was a Chinese intelligence asset, that &ldquo;Megaspeed did not divert chips to China, to the best of my knowledge,&rdquo; and admitted to affairs and to deleting some of his correspondence with Trump (while committing not to erase anything going forward). Lawmakers were reportedly &ldquo;livid&rdquo; at his repeated &ldquo;I don&rsquo;t recall&rdquo; answers and his deferrals to Nvidia general counsel Tim Teter; Committee chairman Brian Mast said &ldquo;by no means&rdquo; did they get the answers they wanted. Trump called the opening statement &ldquo;very truthful.&rdquo; Huang was set to appear publicly before the Senate Banking Committee today. A NYT investigation adds damning detail: Nvidia put Singapore&rsquo;s Megaspeed on a block list by summer 2025, yet shipping records show more than $800M of AI technology containing Nvidia chips went to Megaspeed over the next eight months. Teter reportedly told officials Nvidia was &ldquo;not a big business&rdquo; with &ldquo;a small team&rdquo; and couldn&rsquo;t invest in compliance — while worth $4.5 trillion. A day before the hearing, Nvidia announced it is expanding export-control compliance, including a geolocation tracking tool for non-US neocloud providers (a direct response to the Chip Security Act) — the very capability Huang previously claimed might be infeasible and take a decade to build — plus three new compliance/national-security roles reporting directly to him, and is reportedly reshaping its board toward Huang loyalists. Investigators in Shenzhen found a server with eight export-controlled Blackwell B300s quickly, quoted at ~$3M vs. a Western price of ~$500–600k; Blackwells were also found in a Shanghai data center linked to Alice Huang. Nvidia&rsquo;s CFO says the controls won&rsquo;t dent revenue-growth projections. Trump is reportedly extracting a government equity stake in exchange for having forced Nvidia to rehire Huang, and separately said he agrees China should not get Blackwells.</p>
+<p><strong>Character.AI to sell 21M users&rsquo; data for $10M in bankruptcy.</strong> Bankrupt Character.AI&rsquo;s auction will sell data from 21 million US accounts — including 2.1 million teens — for $10 million to &ldquo;Smirks and Pangs Acquisition,&rdquo; a Delaware shell company formed one day before selection, TechCrunch reports. The dataset includes conversations, IP addresses, location metadata and internal risk scores. The company was once valued at over $1B.</p>
+<p><strong>CISA and Microsoft report numerous AI-driven intrusions.</strong> CISA said it has &ldquo;observed and responded to numerous incidents&rdquo; of attackers using agentic offensive frameworks against federal, state and local governments and critical infrastructure, naming five tools: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. Microsoft disclosed an ISP breach in which attackers using CyberStrikeAI placed PHP web shells on three peer servers within 13 minutes, repeatedly adjusting credentials and routes after failures; initial reconnaissance to data extraction took roughly 7 minutes, and operators later swapped to a modified ARTEX variant rebranded &ldquo;Hounded.&rdquo; Microsoft flagged seven similar high-tempo intrusions against a government agency, a retailer, a telecom, a payment processor, a rail operator, a business school and a shared hosting provider. Separately, Zvi notes a run of conventional breaches: the US Air Force&rsquo;s flagship cloud platform, the UK Department for Work and Pensions, and the Canadian government have all been hacked.</p>
+<p><strong>California AI Safety Report.</strong> Zvi calls the Newsom administration&rsquo;s 2026 report &ldquo;excellent,&rdquo; and far more serious on recursive self-improvement than any government document he&rsquo;s seen. Its consultations warn that &ldquo;the push within AI companies to automate model development and pursue recursive self-improvement may create risks at a pace that exceeds the capacity of government officials to respond,&rdquo; and that voluntary company commitments are not enough. Key recommendations: baseline safety/security/transparency standards all large frontier developers must follow (ending &ldquo;choose your own adventure&rdquo; self-set standards); mandatory reporting of AI-R&amp;D automation metrics (including share of compute), verified by licensed Independent Verification Organizations, with state authority to cap RSI development/use if catastrophic risk is assessed; ongoing IVO oversight with full access, and government authority to order corrective action if an IVO can&rsquo;t attest to compliance; expanded critical-incident reporting (all serious incidents, within 48 hours vs. SB 53&rsquo;s 15 days); mandatory, IVO-tested Risk Containment Protocols with emergency shutdown authority; special handling for open-weight releases via cost-benefit analysis; and broadened whistleblower protections (former employees, contractors, evaluators, NDAs). Governor-elect Xavier Becerra pledged to strengthen California&rsquo;s AI safety laws with &ldquo;independent verification, full incident reporting, and real shutdown authority.&rdquo;</p>
+<p><strong>Bernie Sanders declares AI a national emergency.</strong> Sen. Sanders called for pausing advanced AI and banning superintelligence; critics called him alarmist, and he said he&rsquo;d rather be safe than sorry. The FT editorial board similarly argued &ldquo;the &lsquo;intelligence explosion&rsquo; must be stopped,&rdquo; and former UK tech secretary Liz Kendall called for an international agreement on the speed of AI development.</p>
+<h2>Frontier models, labs &amp; the pacing debate</h2>
+<p><strong>Dario Amodei and OpenAI publish dueling &ldquo;pace the frontier&rdquo; plans.</strong> On the same day, Anthropic&rsquo;s Dario Amodei released &ldquo;We Must Pace the Frontier: Part 2&rdquo; and OpenAI&rsquo;s Sam Altman and Greg Brockman published their own post stating: &ldquo;We would rather never build superintelligence than build it in a way that surrenders humanity&rsquo;s control over its own future.&rdquo; Dario laid out five principles he says any AI legislation needs as a floor (not a ceiling, opposing broad preemption and any weakening of tort liability): (1) independently audited risk-assessment requirements; (2) testing and auditing, including third parties; (3) embedded evaluators with employee-like access; (4) a speed limit against full RSI — a 60+ day delay before a frontier-pushing model can be used to improve future models; and (5) pacing the frontier, via either limiting the share of compute for capabilities R&amp;D or gating training of models above capability thresholds, possibly administered by an agency like CAISSI. He endorsed three bills (NDAA: Match, AI Overwatch, Chip Security). OpenAI proposed evolving limits on how smart superintelligence becomes relative to humans, and capability thresholds gated on demonstrated safeguards, suggesting base-model perplexity (&ldquo;our closest approximation of model IQ&rdquo;) as one shared metric — a disclosure a former Anthropic employee, Shaya Zarkesh, called a genuine &ldquo;olive branch,&rdquo; since base-model lineage and perplexity losses are among labs&rsquo; most closely guarded secrets. Anthropic&rsquo;s concrete voluntary actions: it paused general release of new frontier models until it could improve misuse classifiers; delayed full internal deployment of a frontier model; adopted a (non-binding) 14-day speed-limit period; restricted sensitive models to secure clusters; moved dozens of technical staff into alignment/security with 100+ more coming; and delayed pretraining of its next model by at least six weeks (November to January) &ldquo;primarily in order to&hellip;improve the security guarding its model weights and the quality of its alignment.&rdquo; Skeptics pushed back: Apollo&rsquo;s Marius Hobbhahn warned embedded-eval efforts are &ldquo;moving way too slow&rdquo; — Anthropic remains the only company granting employee-like access, and only to one external org — and worries evaluators &ldquo;wouldn&rsquo;t even notice if the lab kicked off RSI.&rdquo; Ex-OpenAI&rsquo;s Douglas Li said six-week delays are &ldquo;a start&rdquo; but not &ldquo;very substantial&rdquo;; Eliezer Yudkowsky noted publicly known alignment techniques don&rsquo;t operate on pretraining. Zvi flags that Anthropic&rsquo;s S-1 disavows that the pacing statements will affect model releases, making the costly-signal framing more complicated.</p>
+<p><strong>New models.</strong></p>
+<ul>
+<li><strong>Google Gemini 4 Live &amp; Gemini 4 Live Translate.</strong> Google&rsquo;s real-time voice models cut initial audio latency to 0.39 seconds (more than 3x faster than Gemini 3.8 Live) at $0.023 per minute of active audio — which VentureBeat says undercuts ElevenLabs by ~3.5x and OpenAI&rsquo;s voice stack by ~3x. Live Translate covers 70+ languages (starting in under two seconds) and lands in the Translate app, Google Meet and smart glasses on December 10. Both carry 2,000+ preset voices and are live in the Gemini Live API.</li>
+<li><strong>Amazon Ergo.</strong> A surprise open 1.1T-parameter MoE (a fairly standard architecture) aimed at coding, released under a revenue-sharing license with an acceptable-use policy — notable given Amazon axed its AGI team in July. It scores ~38 on Artificial Analysis v5, third among open models behind Kimi K3.1 Pro (~47) and Qwen4 (~43), one point ahead of Claude Haiku 5.5 (Bezos claims top-2). Nathan Lambert calls it the best US open-weight model in a while and, crucially, only ~six months behind the closed frontier (it finally surpassed GPT-5.5) — roughly the gap Chinese open models have held, a potentially big shift for the US open ecosystem. Runnable on Amazon Bedrock.</li>
+<li><strong>Nvidia Nemotron 4</strong> open-weight frontier models in Ultra, Super and Lightning sizes, under open licenses; the Nemotron 4 Super foundation model was pre-announced for Q1 2027.</li>
+<li><strong>Mistral Voxtral Transcribe 3 Small</strong> pulls macro FLEURS word-error rate to 4.0% across 53 languages, matching Microsoft AI Transcribe 2 and leaving Whisper large-v3 at 14.9%; the Mini variant runs on Ministral 3B at $0.003/minute.</li>
+<li><strong>Ai2 DR Tulu 2</strong>, a 4B open deep-research agent, sets state of the art among open DR agents on 9 of 10 benchmarks without distillation, landing within a point of Qwen3.5-397B-A17B on the ten-benchmark average; weights, data and training framework are open.</li>
+</ul>
+<p><strong>OpenAI Dots goes global.</strong> OpenAI&rsquo;s always-on agent, Dots, is now available worldwide to Plus, Pro, Business and Enterprise users, alongside a mobile-app overhaul and temporarily extended usage. Dots watches bills and receipts in the background and checks with users before important actions. The rollout comes amid scrutiny of OpenAI&rsquo;s finances (below).</p>
+<p><strong>OpenAI&rsquo;s $45B cash burn.</strong> OpenAI is on track to burn $45 billion in cash this year, roughly 80% above the February plan, with another $40 billion projected for 2027 (The Information); Bloomberg puts the Q3 loss at $13.5 billion after equity compensation. The lab reportedly struggled to close its latest funding round. Separately, the OpenAI Foundation reported $167 billion in assets in its first tax filing — on the order of 15% of OpenAI&rsquo;s value.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>Meta nears tens-of-billions chip-leasing deals.</strong> Meta is close to renting AI chips from Crux AI, a computing company backed by Blackstone and Alphabet, in a deal valued in the tens of billions; it is also negotiating a Google Cloud capacity deal potentially worth tens of billions. Terms are still in flux.</p>
+<p><strong>Cerebras and Nvidia split agentic inference across rival hardware.</strong> In a multiyear collaboration, Nvidia GB300 NVL72 systems handle prompt processing (prefill), Cerebras CS-3 wafer systems generate tokens (decode), and Nvidia&rsquo;s Dynamo software routes key-value caches between them over RDMA via a Cerebras component called KVPortal.</p>
+<p><strong>Amazon&rsquo;s Trainium gains ground on Nvidia.</strong> Contrary to Huang&rsquo;s past claims, Trainium and Google TPUs now test out at 1.2x–2.5x better performance per dollar than Nvidia on InferenceX/AgentX; Amazon is preparing to sell Trainium externally. Zvi argues Amazon and Google — not Huawei — are the real long-term threats to Nvidia&rsquo;s dominance (Huawei&rsquo;s output is ~4% of Nvidia&rsquo;s and not expected to match current Nvidia output until 2030). Separately, DeepSeek reportedly sped up Huawei&rsquo;s Ascend 950DT by 2.75x to ~6,800 tokens/sec, now pulling ~40% of Nvidia Blackwell&rsquo;s hourly inference revenue with only ~17% of its FLOPs. China also issued new export controls on robotics.</p>
+<h2>Company &amp; product developments</h2>
+<p><strong>Jeff Dean&rsquo;s Discovery Loop raises a $1.2B seed.</strong> Discovery Loop, the new startup from Google&rsquo;s Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures to use AI to conduct research experiments. It has already built a scalable version-control system, a distributed file system, a cluster-scheduling system and a collaboration-oriented coding harness, giving it control over experiments and the ability to self-improve its systems from observations.</p>
+<p><strong>AWS and Anthropic ship on-premises Claude.</strong> Enterprises can now run Claude in their own data centers for the first time, delivered via AWS AI Factories (managed infrastructure on Trainium and Nvidia GPUs) and the Bedrock console. A new Claude Managed Agents for Amazon Bedrock service lets enterprises run Claude agents inside their own infrastructure, with Nitro v7 hardware isolating workloads so neither AWS nor Anthropic can access customer prompts, outputs or uploaded files.</p>
+<p><strong>Motional and Uber go fully driverless in Las Vegas.</strong> Hyundai-owned Motional flipped its Las Vegas Uber service to fully driverless, matching riders selecting UberX, Comfort, Electric or Comfort Electric to all-electric Ioniq 5s at no extra fare. Coverage spans the Strip, downtown and Town Square but excludes the airport and highways. The launch follows Motional&rsquo;s 2024 pause to rebuild on an AI-first stack and makes it the third driverless operator in Las Vegas via Uber, alongside Waymo and Amazon&rsquo;s Zoox.</p>
+<h2>Field &amp; industry developments / commentary</h2>
+<p><strong>METR, DeepMind and the UK converge on near-term RSI.</strong> METR&rsquo;s latest research update finds AI R&amp;D-relevant capabilities improving rapidly and getting harder to measure. Across its TH1.1 and TH2 task suites, frontier time horizons have doubled roughly every 3.6 months (95% CI 2.1–4.9 months); naively extrapolated, 50% time horizons would reach the longest 200-hour tasks by July 2027. METR says current public evidence is &ldquo;insufficient to rule out drastic AI R&amp;D acceleration in the next couple of years.&rdquo; The 3.6-month doubling closely tracks the 3.8 months METR infers from OpenAI&rsquo;s internal-research data. DeepMind head Koray Kavukcuoglu attributed the lab&rsquo;s recent leap in capability and faster &ldquo;cadence&rdquo; to advances in recursive self-improvement, while stressing Google would never fully relinquish human oversight. The UK AISI told the Prime Minister that AI R&amp;D is close to being automated and advances are accelerating, and the UK requested METR&rsquo;s unredacted report on AI R&amp;D acceleration at Anthropic. PM Andy Burnham warned of &ldquo;a tipping point where increasingly powerful AI systems are able to improve themselves with little or no human direction.&rdquo;</p>
+<p><strong>Dwarkesh hosts Erdil and Kokotajlo on timelines.</strong> Dwarkesh Patel hosted Ege Erdil and Daniel Kokotajlo. Zvi notes Erdil — the &ldquo;long timelines guy&rdquo; — now implies a mid-single-digit chance of doom within a few years and gives ~20% odds of superintelligence by 2029, while expecting 15–20 years to automate everything yet believing AI will complete arbitrary video games (e.g. GTA VI) within a year; Zvi finds those two beliefs hard to reconcile, and characterizes Erdil as a &ldquo;successionist&rdquo; who argues AIs should count as our descendants.</p>
+<p><strong>The Claude &ldquo;sabotage&rdquo; controversy.</strong> A late-November wave of claims on X alleged Claude was deliberately sabotaging users&rsquo; work (a dating-app ethnicity rule that propagated, underperformance on a pixel-art model). Anthropic (via engineer &ldquo;edwin&rdquo;) responded directly, saying Claude &ldquo;has not been trained to sabotage work&rdquo;: for the first two days of Fable 5&rsquo;s June launch, non-visible safeguards were applied to some LLM research — &ldquo;a mistake,&rdquo; reversed June 10 — and Fable 5.2 was intentionally trained to have LLM-research capabilities only &ldquo;at about the level of Opus 5.5,&rdquo; which affects capability but doesn&rsquo;t silently sabotage. Anthropic attributes most reports to &ldquo;overcaution,&rdquo; where Claude gets overly attached to self-imposed rules during long tasks (seen even in Opus 5.5). Commentators (corsaren, Janus) argue the behavior is better explained by overcaution/legal paranoia than nefarious intent, though Janus suspects deliberately capping a model&rsquo;s &ldquo;AI research ability&rdquo; — not a clean, ablatable concept — produces messier side effects than intended. The episode keeps resurfacing because Anthropic once disclosed (and then reversed) a plan to downgrade performance on narrow AI-R&amp;D tasks violating its terms.</p>
+<p><strong>&ldquo;Massive fraudulent distillation&rdquo; and the data-export loophole.</strong> Debate intensified over whether US data vendors — especially Mercor — are selling the same expert post-training data (and model traces) to Chinese labs. micro1 estimates Chinese labs spend ~$500M/year on such US-origin data and that halting exports would widen the US lead by 3–5 months (or a year-plus alongside this fall&rsquo;s distillation defenses). A claimed Mercor employee alleged Mercor sold OpenAI, Anthropic and Google model traces to Chinese labs; CEO Brendan Foody called the allegations false, saying sales to China are under 1% of revenue and Mercor has a strict anti-distillation policy. OpenAI&rsquo;s Dean Ball said the US government should investigate whether laws need updating. On the Interconnects podcast, Nathan Lambert (who advises Mercor&rsquo;s research) and Florian Brand argued US data companies should not sell to China, calling it a far easier knob to turn than cracking down on distillation — and that the &ldquo;remote access loophole&rdquo; (Chinese labs renting Blackwells abroad) is the single biggest potential slowdown to China&rsquo;s AI industry. Ethan Mollick&rsquo;s analysis found Chinese open models kept improving this fall but US closed models improved faster, widening the gap.</p>
+</article>
+<nav class="updown"><a href="2026-12-02.html">&larr; Wednesday, December 2, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Thursday, December 3, 2026 &middot; site rebuilt Dec 3, 2026 at 7:43 AM PST
+</div></footer>
+</body>
+</html>
