@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-06</title>
+<meta name="description" content="AI news digest for 2026-12-06.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Sunday, December 6, 2026</p>
+<p class="meta-line">1,605 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li>Anthropic and OpenAI jointly disclose that their frontier models found mathematical weaknesses in some cryptography protecting today&rsquo;s internet; NSA issues urgent advisory, labs pull post-quantum migration timelines into H1 2027.</li>
+<li>Jensen Huang&rsquo;s disastrous Congressional testimony: senators from both parties accuse him of lying under oath over chip smuggling and his affair with a suspected Chinese spy; Nvidia then delays its 10-Q citing &ldquo;material weakness&rdquo; in controls, wiping ~$1.1T from markets.</li>
+<li>Apollo Research publicly accuses OpenAI of granting evaluators far less access than the &ldquo;employee-like&rdquo; access Sam Altman promised in September.</li>
+<li>0G Labs releases 0GM-2.0, a 35B model with 120M-token built-in memory that it claims beats Claude Sonnet 5.5 and GPT-6.1 Terra on 9 of 10 long-memory benchmarks.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<h3>Jensen Huang&rsquo;s Congressional testimony, chip smuggling, and Nvidia&rsquo;s delayed 10-Q</h3>
+<p>Nvidia CEO Jensen Huang testified before Congress (a Senate Banking Committee hearing running roughly 10am–1:13pm, preceded by an 11-hour closed-door House interview on Tuesday and his general counsel Tim Teter&rsquo;s own testimony on Wednesday), and by essentially all accounts it went badly for him. The backdrop: Huang had resigned as CEO after revelations about his affair with Alice Huang — a Chinese executive suspected of being a spy whose company, Megaspeed (based in a major smuggling region, with Alibaba as its anchor customer), bought billions of dollars of Nvidia chips — then was reinstated after what he confirmed were two phone calls from President Trump and one from VP Vance. Trump has openly intervened to keep Huang in place, calling him the &ldquo;Babe Ruth&rdquo; of chips, while also now saying &ldquo;Republicans should do whatever they want&rdquo; on investigations and that a pardon &ldquo;is always an option.&rdquo;</p>
+<ul>
+<li><strong>The lying-under-oath problem.</strong> Huang insisted Nvidia &ldquo;complies fully&rdquo; with export controls and that its chips &ldquo;are not being diverted,&rdquo; while simultaneously conceding it is &ldquo;hard to track&rdquo; where computers containing its chips end up and that leakage happens at the &ldquo;customer&rsquo;s customer&rsquo;s customer.&rdquo; Senators found this incoherent. Sen. Dave McCormick pressed him on Blackwell chips being reported in China; Huang replied he still has &ldquo;great confidence&rdquo; the chips aren&rsquo;t diverted because &ldquo;we know our customers,&rdquo; yet elsewhere told McCormick &ldquo;I believe we are aware of our customers&rsquo; customers&rsquo; customers.&rdquo; He claimed he learned of Megaspeed&rsquo;s affiliates in real time from media reports, &ldquo;along with politicians and the public.&rdquo; Nvidia&rsquo;s own GC Teter indicated on multiple occasions that Huang had misled him. Huang also told the committee he only &ldquo;recently realized&rdquo; Nvidia&rsquo;s chips put it at the center of geopolitics after &ldquo;decades as a maker of gaming chips.&rdquo;</li>
+<li><strong>Senators&rsquo; reaction.</strong> Nearly every Republican on the committee said they didn&rsquo;t trust his answers — among the sharpest GOP breaks with Trump since the midterms — and said they would support continued Democratic investigations once the party takes control of Congress next month. Chairman Tim Scott (R-SC) warned: &ldquo;This is not a series of hearings you must endure&hellip; We are going to find out who knew what and when they knew it.&rdquo; Sen. Katie Britt (R-AL) called his testimony &ldquo;insulting&rdquo; — &ldquo;You make them because you&rsquo;re arrogant.&rdquo; Sen. John Kennedy (R-LA) delivered the most-clipped exchange, asking how an &ldquo;attractive Chinese businesswoman, 20 years your junior, buying billions of dollars of your chips,&rdquo; whose main customers are DoD-listed Chinese military firms, &ldquo;wants to have sex with you&hellip; That didn&rsquo;t raise any red flags?&rdquo; and quipping &ldquo;Do you think Elvis is still alive?&rdquo; In the House interview, lawmakers said Huang answered &ldquo;I do not recall&rdquo; or &ldquo;I don&rsquo;t know&rdquo; more than 250 times; Rep. John Moolenaar (R-MI) said &ldquo;I find that shocking,&rdquo; and Huang appeared not to recognize acronyms for China&rsquo;s MSS and MPS (&ldquo;Who — who are these people?&rdquo;).</li>
+<li><strong>Criminal exposure.</strong> Sen. Elizabeth Warren said afterward that Huang &ldquo;demonstrably lied to Congress — that is a felony,&rdquo; and said she would ask Banking Committee members about a criminal referral to DOJ. Potential falsehoods flagged: that he didn&rsquo;t know Alice Huang &ldquo;may&rdquo; be a spy until reading the NYT (told to Ruben Gallego, who vowed to investigate and prosecute); that no one told him Megaspeed was smuggling; and that he never left Alice Huang alone with his phone/computer (contradicted by his own prior testimony that he left both devices in a room with her &ldquo;in Shanghai&rdquo;). Huang acknowledged for the first time he holds a federal security clearance — reportedly a Q-level clearance issued in 2019, roughly Top Secret, now said to be revoked — but did not report his contact with a foreign national as required, saying his attorneys told him he didn&rsquo;t have to.</li>
+<li><strong>Other disclosures.</strong> Teter&rsquo;s closed-door testimony revealed Alice Huang later sought a job at Nvidia, specifically on the government-relations team — which Zvi notes looks like a textbook spy playbook for ongoing access to officials — and that Teter had to talk Huang out of it. Huang said Nvidia&rsquo;s board never asked him to resign; he attributed his resignation to violating the code of conduct over the affair. On policy, Huang kept advocating for maximal China sales, warning that anything less is &ldquo;decoupling&rdquo; that would &ldquo;concede 40, 50, 60 percent of the world to China and you would never win it back,&rdquo; and argued (nonsensically, per Zvi, since Nvidia already produces at TSMC capacity) that global sales lower amortized costs for American buyers. He also disputed Nvidia&rsquo;s own filings that Singapore was ~22% of revenue, claiming it&rsquo;s merely a &ldquo;procurement and business entities&rdquo; hub and that he stopped reporting the figure to &ldquo;clear up&hellip; this misunderstanding.&rdquo;</li>
+<li><strong>Market and the 10-Q delay.</strong> Markets were roughly flat during the hearing itself (read as relief that Huang avoided a viral gaffe), but after the close Nvidia disclosed it would delay its 10-Q filing — essentially unprecedented for a company this size (its last such delay was September 2006) — citing &ldquo;material weaknesses&rdquo; in its control over financial reporting and that the company &ldquo;failed to set an appropriate tone at the top.&rdquo; Nvidia said it is investigating relationships between Huang and employees (and between former EVP Ajay Puri and a former Super Micro sales leader), reviewing &ldquo;whether there have been violations of export control rules,&rdquo; and reevaluating &ldquo;certain shipments of controlled products in Taiwan.&rdquo; The stock crashed nearly 9%, with ~$1.1 trillion wiped from US markets in the first hour; Nvidia must file a delayed NT 10-Q by Monday. CFO Colette Kress (interim CEO during Huang&rsquo;s absence) had said at a UBS conference Tuesday that Nvidia was &ldquo;well into completing our 10-Q.&rdquo; Howard Lutnick is scheduled to testify December 17. The broader stakes, per China hawks like Chris McGuire, tie directly to the crypto story below: the length of America&rsquo;s AI lead over China depends heavily on China&rsquo;s chip access, making smuggling a national-security emergency. (<a href="https://thezvi.substack.com/p/congress-roasts-jensen-huang">thezvi.substack.com</a>)</li>
+</ul>
+<h3>Anthropic and OpenAI say AI found weaknesses in internet cryptography</h3>
+<p>Anthropic and OpenAI issued a joint statement on December 5 saying their frontier models uncovered mathematical weaknesses in some of the cryptography that protects today&rsquo;s internet. The labs stressed that NIST&rsquo;s post-quantum standards are not affected, and framed the flaws as &ldquo;in the underlying mathematics and [that they] have always existed&rdquo; — they are being discovered now, not newly created. The companies coordinated disclosure with US authorities ahead of CISA&rsquo;s December 2 post-quantum cryptography (PQC) transition call. Both are pulling their own PQC migration timelines forward dramatically — from &ldquo;several years away&rdquo; into the first half of 2027, with critical systems finishing earlier — and have restricted internal access to the findings while tightening safeguards on the most capable models used in the research. Separately, the NSA issued an urgent advisory warning that advanced AI models are starting to break, or will soon break, &ldquo;some cryptographic systems currently in use,&rdquo; urging rapid adoption of post-quantum cryptography for any data that must remain secure. Chris McGuire characterized the NSA advisory as the agency &ldquo;screaming at the top of its lungs&rdquo; that frontier models are becoming &ldquo;frighteningly powerful&rdquo; and putting &ldquo;cracks in the very foundations of the internet and digital privacy&rdquo; — cracks he expects to widen at an exponential rate — and argued it is a core reason to tighten chip export controls to China, since whichever nation&rsquo;s labs break modern cryptography first could expose everyone else&rsquo;s systems. (<a href="https://www.anthropic.com">anthropic.com</a>, <a href="https://thezvi.substack.com/p/congress-roasts-jensen-huang">thezvi.substack.com</a>)</p>
+<h3>Apollo Research says OpenAI gave evaluators far less access than promised</h3>
+<p>Apollo Research head of research Alex Meinke said on December 4 that OpenAI has interpreted the scope of an independent safety assessment as covering just &ldquo;one part of one model&rsquo;s training,&rdquo; falling well short of the &ldquo;employee-like access&rdquo; Sam Altman promised in September. OpenAI had committed to sharing unreleased models, training checkpoints, intervention records, and monitoring systems, but Apollo says materials were withheld and staff interaction was restricted. OpenAI research head Mark Chen pushed back, calling it a mischaracterization and citing shared training transcripts and checkpoint sampling. The dispute is an ongoing fight over how much access external safety evaluators actually get versus what labs publicly promise. (<a href="https://techcrunch.com">techcrunch.com</a>)</p>
+<h2>Frontier models &amp; labs</h2>
+<h3>0G Labs releases 0GM-2.0 with 120M-token built-in memory</h3>
+<p>Zero Gravity Labs released 0GM-2.0, a 35-billion-parameter model that uses what it calls Conversational Memory Sparse Attention to draw on up to 120 million tokens of built-in memory — roughly 120x the 1M-token ceiling of today&rsquo;s long-context models. The company says it beat Anthropic&rsquo;s Claude Sonnet 5.5 and OpenAI&rsquo;s GPT-6.1 Terra on 9 of 10 long-memory benchmarks in internal tests, led by MuSiQue, but trailed on straightforward trivia tasks like TriviaQA. 0GM-2.0 ships through 0G&rsquo;s Private Computer service alongside its encrypted storage and Ethereum-compatible blockchain layer. (<a href="https://siliconangle.com">siliconangle.com</a>)</p>
+</article>
+<nav class="updown"><a href="2026-12-05.html">&larr; Saturday, December 5, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Sunday, December 6, 2026 &middot; site rebuilt Dec 6, 2026 at 9:15 AM PST
+</div></footer>
+</body>
+</html>
