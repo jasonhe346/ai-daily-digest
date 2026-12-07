@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-07</title>
+<meta name="description" content="AI news digest for 2026-12-07.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Monday, December 7, 2026</p>
+<p class="meta-line">2,285 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>Jensen Huang&rsquo;s disastrous Congressional testimony</strong>: Senators from both parties accuse the Nvidia CEO of lying under oath about chip smuggling and his affair with a suspected Chinese spy; Warren says she&rsquo;ll pursue a criminal referral, and Nvidia then delays its 10-Q citing &ldquo;material weakness&rdquo; in controls.</li>
+<li><strong>AI cryptography breakthrough goes official</strong>: OpenAI and Anthropic jointly confirm their unreleased models found real weaknesses in deployed cryptography; the NSA is reportedly weighing clearances and first-access rules for AI crypto research.</li>
+<li><strong>Anthropic refuses UK Parliament&rsquo;s demand</strong> for an unredacted METR report showing its AI R&amp;D is accelerating &ldquo;roughly twice as fast as before,&rdquo; citing trade secrets.</li>
+<li><strong>OpenAI claims to disprove the smooth 4D Poincaré conjecture</strong> with an AI-written preprint; DeepMind separately releases AI-formalized Lean versions of ~28,000 math/CS papers.</li>
+<li><strong>Cognition (Devin) raises $3B+ at a $78B valuation</strong>, up from $48B three months earlier.</li>
+<li><strong>Gemini 4 Neon</strong> drives Gemini usage to all-time highs; Google AI Ultra subscribers more than double.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Jensen Huang&rsquo;s Congressional testimony and Nvidia&rsquo;s unraveling.</strong> Nvidia CEO Jensen Huang testified before the Senate Banking Committee (after an 11-hour closed-door House interview two days earlier), and by nearly all accounts it went badly. The hearing centered on allegations that Nvidia chips have been smuggled into China, Huang&rsquo;s affair with Alice Huang — a Chinese executive suspected of being a spy, 20 years his junior, whose company Megaspeed bought billions in chips with Alibaba as an anchor customer — and Huang&rsquo;s broader adversarial stance toward export controls. Key facts and flashpoints:</p>
+<ul>
+<li><strong>Nearly every Republican on the committee said they did not trust Huang&rsquo;s answers</strong>, one of the sharpest GOP breaks with President Trump since the midterms. They said they would support Democratic efforts to keep investigating Nvidia when Democrats take control next month. Chairman Tim Scott (R-SC) told Huang: &ldquo;This is not a series of hearings you must endure and then hope it fades… We are going to find out who knew what and when they knew it.&rdquo; Sen. Katie Britt (R-AL) called his testimony &ldquo;insulting,&rdquo; saying &ldquo;You make them because you&rsquo;re arrogant.&rdquo; Sen. John Kennedy (R-LA) mocked his credibility: &ldquo;Do you think Elvis is still alive?&rdquo;</li>
+<li><strong>Potential perjury exposure.</strong> Sen. Elizabeth Warren said afterward that Huang &ldquo;demonstrably lied to Congress — that is a felony,&rdquo; and said she would ask Banking Committee members about a criminal referral to DOJ. Sen. Ruben Gallego and others signaled similar intent. Huang claimed he first learned Alice Huang &ldquo;may&rdquo; be a spy from recent NYT reporting; claimed no one told him Megaspeed was smuggling; and told Kennedy he never gave her unsupervised access to his phone/laptop — contradicting his prior sworn testimony that he left both devices alone with her in a room &ldquo;in Shanghai.&rdquo; Nvidia general counsel Tim Teter indicated in his own testimony that Huang had misled him on multiple occasions.</li>
+<li><strong>Export-control contradictions.</strong> Huang insisted Nvidia &ldquo;complies fully&rdquo; and that its chips &ldquo;are not being diverted&rdquo; — while simultaneously conceding it&rsquo;s &ldquo;difficult to track where… the computers that contain chips could be diverted.&rdquo; Asked by Sen. Dave McCormick why Blackwell chips are turning up in China after assurances they wouldn&rsquo;t, he reaffirmed &ldquo;great confidence&rdquo; they aren&rsquo;t diverted because &ldquo;we know our customers.&rdquo; He also disputed his own company filings, denying Singapore had ever been 22% of revenue (and noting Nvidia stopped reporting the Singapore figure).</li>
+<li><strong>&ldquo;I don&rsquo;t recall&rdquo; ~250+ times.</strong> The two House committees said Huang said &ldquo;I do not recall&rdquo; or &ldquo;I don&rsquo;t know&rdquo; more than 250 times. He appeared not to recognize acronyms for China&rsquo;s MSS and MPS intelligence/police services (&ldquo;Who — who are these people?&rdquo;).</li>
+<li><strong>Security clearance.</strong> Huang acknowledged for the first time publicly holding a federal security clearance (CNN: a Q-level clearance issued in 2019, roughly Top Secret, reportedly recently revoked). He admitted he did not report his contact with Alice Huang, as clearance holders are required to do, saying his attorneys told him he didn&rsquo;t have to.</li>
+<li><strong>The reinstatement.</strong> Huang said he received two calls from Trump and one from VP JD Vance between his resignation and reinstatement. Trump continues to defend him as the &ldquo;Babe Ruth&rdquo; of chips but said &ldquo;Republicans should do whatever they want to do,&rdquo; and that he could &ldquo;very easily&rdquo; change his mind depending on what emerges. A solicited $25M &ldquo;ballroom&rdquo; donation also surfaced. Commerce Secretary Howard Lutnick is scheduled to testify December 17.</li>
+<li><strong>New disclosure:</strong> Teter&rsquo;s closed-door testimony revealed that Alice Huang sought a job at Nvidia earlier this year — specifically on the government-relations team — and that Huang reportedly had to be talked out of it.</li>
+</ul>
+<p><strong>Nvidia delays its 10-Q, citing &ldquo;material weakness.&rdquo;</strong> After the close on Friday, Nvidia announced it would delay its quarterly 10-Q filing (deadline 5:30pm ET), the first such delay for the company since September 2006 and essentially unprecedented for a firm this size; it must now file an NT 10-Q by Monday. Nvidia said it found <strong>material weaknesses in internal control over financial reporting</strong> and that &ldquo;senior management failed to set an appropriate tone at the top.&rdquo; The company is investigating relationships between Huang and employees, between former EVP Ajay Puri and a former Super Micro sales leader, and is reviewing &ldquo;whether there have been violations of export control rules&rdquo; and &ldquo;certain shipments of controlled products in Taiwan.&rdquo; Past audit reports can no longer be relied upon. The stock fell nearly 9% intraday on the news, with roughly $1.1 trillion wiped from the US market in the first hour (CFO Colette Kress, interim CEO during Huang&rsquo;s absence, had said days earlier the company was &ldquo;well into completing&rdquo; the 10-Q). Separately, <strong>Taiwan&rsquo;s economy ministry said it is working with US authorities investigating possible illegal transshipment of advanced AI servers to China through third countries.</strong></p>
+<p><strong>Anthropic refuses UK Parliament&rsquo;s demand for an unredacted METR report.</strong> Anthropic told the UK Parliament on December 4 it would not hand over an unredacted copy of METR&rsquo;s November 5 report on how fast its AI R&amp;D is accelerating, citing commercially sensitive trade secrets. Committee chair Liam Byrne published the refusal on December 5, arguing that trade secrets &ldquo;should not take precedence over public safety&rdquo; given the risks of self-improving AI, and said the exchange shows why new AI safety legislation is needed now. Anthropic acknowledged METR&rsquo;s finding that its models are improving &ldquo;roughly twice as fast as before on clearly defined tasks&rdquo; but declined confidential disclosure of the full evidence.</p>
+<p><strong>AI cryptography breakthrough confirmed; NSA weighs new restrictions.</strong> In a rare joint statement, OpenAI and Anthropic confirmed that their researchers — testing unreleased models — independently found weaknesses in some of the cryptography that protects the internet, which they reported to the US government. Both say the flaws pose no immediate, widespread public threat and do not affect NIST&rsquo;s post-quantum standards, but they endorse the NSA&rsquo;s advisory urging a faster migration to post-quantum (quantum-resistant) cryptography, and said they are taking internal steps to shore up their own systems in the first half of 2027. Eight tech companies backed the US push; Google gave affected websites until March 15 to replace certificates (ECDSA P-256) that Chrome will stop trusting. Reuters reported the <strong>NSA is now weighing new rules for AI-powered cryptography work</strong>, potentially including security clearances for researchers and first access to any significant code-breaking findings, though details and scope are unconfirmed. Commentator Chris McGuire framed this as evidence that the length of the US lead over China in AI &ldquo;matters A LOT,&rdquo; tying it back to the Nvidia export-control fight — if Chinese labs break modern cryptography first (or open-source such a model), US systems could be exposed before migration is complete.</p>
+<p><strong>OpenAI restricts independent safety evaluators, Apollo says.</strong> An Apollo Research executive says OpenAI limited the firm&rsquo;s safety evaluation to a narrow slice of one model&rsquo;s training. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement-learning run to date. This is an ongoing dispute over third-party model access that bears on the broader safety-evaluation debate.</p>
+<p><strong>China proposes a mandatory off-switch for companion robots.</strong> China proposed requiring humanoid robots to include a one-button switch that turns off their companionship mode, as part of rules aimed at preventing users from becoming emotionally dependent on them.</p>
+<p><strong>Amazon requires preapproval for AI toys.</strong> After safety tests found some AI chatbot toys gave children unsafe advice, Amazon de-listed such toys and began requiring preapproval, with new requirements for content filters and parental controls.</p>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>Gemini 4 Neon drives record usage.</strong> Google CEO Sundar Pichai posted that Gemini app usage is at all-time highs following the release of Gemini 4 Neon, described as relatively affordable, extremely fast, &ldquo;remarkably intelligent,&rdquo; and &ldquo;free of affect.&rdquo; Google has processed over 100 trillion cumulative tokens on Neon since its launch last month, and Google AI Ultra subscribers (who pay $100/month) have more than doubled.</p>
+<p><strong>Juice-1, a design-focused model, goes viral.</strong> Pietro Schirano, a former Anthropic engineer, released Juice-1, an LLM trained &ldquo;to behave and reason as a designer&rdquo; — meant to take the initial designs produced by frontier chatbots and add extra &ldquo;juice,&rdquo; producing sleeker landing pages, slides, and graphics. It is positioned as a complement to frontier models rather than a replacement and is available as a research-preview app. The launch attracted 4M+ views and ~50,000 bookmarks over the weekend. Its performance has not been independently verified.</p>
+<p><strong>Other new models.</strong> Slashy released <strong>Prose</strong>, a writing model built to sound human; in a blind test readers preferred its output over frontier models 94% of the time, though it falls short on long-form fiction and non-English writing. Microsoft released <strong>MAI-Transcribe-2.5</strong>, a transcription model that labels speakers and uses a custom glossary to catch names and jargon. Alibaba released <strong>Qwen4-35B-A3B</strong>, able to analyze long documents, photos, and video locally on-device given sufficient hardware. Ai2 released <strong>Molmo 3</strong>, which can point to a specific part in an image by marking it directly on the photo.</p>
+<h2>Research &amp; AI-for-math</h2>
+<p><strong>OpenAI claims to disprove the smooth 4D Poincaré conjecture.</strong> OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture by constructing &ldquo;exotic four-spheres&rdquo; — smooth four-manifolds homeomorphic but not diffeomorphic to the four-sphere — shapes the conjecture holds cannot exist. The work (titled around &ldquo;Exotic four-spheres detected by Khovanov homology&rdquo;) offers two proof routes but only a formally verified Lean proof for one of them. OpenAI cautions that results in its math repository that aren&rsquo;t formally verified could contain errors. This is a notable claim in the escalating race to use AI for frontier mathematics, and will need verification from the mathematics community.</p>
+<p><strong>DeepMind releases &ldquo;Formal Papers&rdquo;: ~28,000 papers formalized in Lean.</strong> Google DeepMind quietly posted to GitHub (no launch announcement; found by X users on Saturday) a collection of AI-written Lean versions of <strong>27,939 published math and computer-science papers</strong>, so a computer can mechanically check every step of the reasoning. DeepMind pointed its Gemini 4 model at the papers and had it rewrite each as Lean 4 code; no file contains a &ldquo;sorry&rdquo; (Lean&rsquo;s placeholder for an unverified step). The collection spans 42 Apache-2.0 repositories sorted by publication period; 94% of papers date from 2020 or later.</p>
+<ul>
+<li>The viral number: <strong>1,109 papers (4.0%) carry a &ldquo;Refuted Key Results&rdquo; section</strong> — 2.1% of math papers and 5.9% of CS papers — which some on X pitched as AI catching flawed proofs.</li>
+<li>The key caveat DeepMind itself stresses: a &ldquo;refutation&rdquo; means Lean proved the <em>Lean translation</em> of a claim is false, not necessarily the paper. Flags often reflect omitted conventions, hidden assumptions, or translation mistakes (e.g., the AI dropping the word &ldquo;positive&rdquo;). Lean can verify the logic but cannot verify the translation matched the paper. Notably, 219 of 920 flagged papers with comparable data (~24%) already had a newer arXiv version than the one formalized. The fair reading: the 1,109 are &ldquo;leads, not findings.&rdquo; The number to watch is the share of flags authors confirm versus those where they reply &ldquo;your AI misread my definition.&rdquo; Optimization and control is the largest category (2,327 papers), underpinning logistics, trading models, and AI training itself.</li>
+</ul>
+<h2>Company, product &amp; industry developments</h2>
+<p><strong>Cognition raises $3B+ at $78B valuation.</strong> Devin-maker Cognition raised more than $3 billion at a $78 billion valuation — up sharply from $48 billion just three months earlier, one of the steepest AI-startup valuation climbs of the year.</p>
+<p><strong>OpenAI tells staff to target revenue as &ldquo;North Star&rdquo; before IPO.</strong> OpenAI is pushing staff to prioritize near-term revenue growth over user-base growth ahead of its planned IPO, shifting its central metric to &ldquo;time-discounted revenue&rdquo; (roughly the present value of future revenue). The shift signals heightened pressure to show sales momentum amid fierce competition.</p>
+<p><strong>OpenAI reverses its planned Cursor/Grok Build cutoff after SpaceX deal.</strong> OpenAI reversed a planned cutoff for Grok Build (the coding tool formerly called Cursor) following Cursor&rsquo;s acquisition by SpaceX; a new deal keeps OpenAI models available in the editor and will expand access to Astra.</p>
+<p><strong>Colossus 2 to double power.</strong> Elon Musk said xAI&rsquo;s Colossus 2 will double its current 1,246 MW of IT power within roughly 30 days, underscoring the continued breakneck pace of AI datacenter buildout.</p>
+<p><strong>Hugging Face CEO defends Nvidia&rsquo;s $12.93B acquisition.</strong> Clem Delangue told Face the Nation he still trusts Nvidia with his company and called the regulatory scrutiny of Nvidia&rsquo;s pending $12.93 billion acquisition a &ldquo;smear campaign&rdquo; — a notable defense amid the broader anti-Nvidia climate in Washington.</p>
+<p><strong>Study finds AI writing in court opinions.</strong> A new study estimated that 3.22% of 2026 US state supreme court opinions show signs of AI-assisted writing — the highest share of any court level studied — raising fresh questions about AI&rsquo;s quiet infiltration into judicial work.</p>
+</article>
+<nav class="updown"><a href="2026-12-06.html">&larr; Sunday, December 6, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Monday, December 7, 2026 &middot; site rebuilt Dec 7, 2026 at 7:41 AM PST
+</div></footer>
+</body>
+</html>
