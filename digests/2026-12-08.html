@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-08</title>
+<meta name="description" content="AI news digest for 2026-12-08.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Tuesday, December 8, 2026</p>
+<p class="meta-line">2,502 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>AI labs pause cryptography research at the government&rsquo;s request</strong> — Anthropic, OpenAI and (to a lesser extent) Google found faster-than-expected weaknesses in internet encryption, reported them to the NSA, and are migrating their own systems to post-quantum crypto by H1 2027.</li>
+<li><strong>Blue Origin raises $10B+ at a ~$140B valuation</strong>, with OpenAI, Nvidia, Bezos, Amazon, JPMorgan and others funding orbital AI data centers (Project Sunrise).</li>
+<li><strong>Tesla and SpaceX call off merger talks</strong>; Tesla shares fell ~9% premarket.</li>
+<li><strong>Meta ships Muse Charm</strong>, a $299 keychain-sized agent-first AI device, beating OpenAI and Anthropic to a dedicated AI gadget.</li>
+<li><strong>Nvidia&rsquo;s secret 2020 deal with Beijing</strong> to clear its $6.9B Mellanox acquisition required supplying chips to Chinese state firms, adding weight to a congressional probe.</li>
+<li><strong>Anthropic&rsquo;s Levent Alpöge claims proofs of the abc conjecture and other number-theory giants</strong> using Claude, following last month&rsquo;s Riemann work.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>AI labs pause cryptography research at the government&rsquo;s request.</strong> This is the day&rsquo;s biggest story. All three top AI labs — Anthropic, OpenAI, and to a lesser extent Google — told the NSA they are making way faster-than-expected progress on breaking encryption, the same way they&rsquo;re accelerating across the rest of mathematics. Reuters confirmed all three have paused that research, after the Trump administration asked them to. Anthropic and OpenAI issued a joint statement: while testing unreleased models, researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and &ldquo;have always existed,&rdquo; do not affect NIST&rsquo;s post-quantum standards, and are &ldquo;not an immediate threat to the public.&rdquo; The labs promptly reported the findings to the US government, which referred to the discoveries in a December 2 announcement, and the NSA issued a public warning plus specific guidelines for companies faster than even the labs anticipated. The labs say they&rsquo;ve restricted access to the findings, tightened security around their most capable models, are not publishing methods or discovery timelines, and are adding safeguards to prevent their commercial/internal models from helping develop new attacks. Both Anthropic and OpenAI are accelerating migration of their own systems to post-quantum cryptography from &ldquo;several years out&rdquo; to the first half of 2027, with critical systems finishing earlier — a credible signal of what they consider a safe timeline.</p>
+<ul>
+<li><strong>What was found:</strong> Officially unknown. Tempo CEO Matt Huang&rsquo;s widely-circulated read: elliptic curve cryptography has new <em>classical</em> (not quantum) theoretical attacks that make it weaker than previously known; this applies across multiple curves, not one; the attacks aren&rsquo;t practical today but could be hill-climbed by AI once known; expensive per-address attacks will threaten high-value wallets first. He urges all cryptocurrencies — including Bitcoin — to move to post-quantum crypto and stresses &ldquo;cryptographic agility&rdquo; (being able to rotate more than once). Nadim Kobeissi says the signs point to 128-bit elliptic curves being &ldquo;partially weakened without being broken outright,&rdquo; with migration needed within 2–3 years; John David Pressman argues that post-Riemann, 2–3 years of progress &ldquo;might take 2–3 months&rdquo; and the urgency is justified. Tempo will be fully post-quantum by Q1 2027; Ethereum, Solana, Hyperliquid, and Monad reportedly have plans.</li>
+<li><strong>The regulatory revelation:</strong> Axios (Jim VandeHei) made explicit that the NSA scrutinizes — and occasionally slows or pulls back — unreleased models more thoroughly than publicly known, &ldquo;like a secret regulatory regime.&rdquo; OpenAI&rsquo;s roon confirmed the gist: you must convince the feds a new model is safe before launching, or &ldquo;men with proverbial guns and export control bans show up.&rdquo; The regime is nominally &ldquo;voluntary.&rdquo; One intel fear: China could steal the cryptography work; another concern (Lil Nic Carter) is that pausing means discoveries will instead be made by open-weight Chinese models on a 6–12 month lag, with no responsible disclosure. Sam Altman (on the a16z podcast) said cryptography is such a national-security issue that the government will &ldquo;drive this one&rdquo; and set the rules of engagement, requiring &ldquo;a new level of closeness&rdquo; between government and companies. Sources: Zvi/Don&rsquo;t Worry About the Vase, Reuters, Axios, joint Anthropic/OpenAI statement.</li>
+</ul>
+<p><strong>Nvidia&rsquo;s secret 2020 deal with Beijing.</strong> Chinese regulatory filings cited by CBS News show Nvidia struck a secret 2020 agreement with the Chinese government to secure its $6.9B Mellanox acquisition, committing to supply Nvidia chips to Chinese state-controlled firms. The deal was kept from investors for more than three years, and some details remain undisclosed. The documents reference an $18M Shanghai server deal and name Hangjin Technology and DeepSeek as beneficiaries — DeepSeek reportedly used the networking gear to offset slower chip interconnects. The disclosure adds fresh weight to the congressional probe of Jensen Huang&rsquo;s export-control dealings. TechCrunch, CBS, and TLDR all covered it; the deal was &ldquo;not unprecedented,&rdquo; as other US firms have similar arrangements with China that the US government rarely scrutinizes.</p>
+<p><strong>DOJ opens FARA probe of Alice Huang.</strong> The Department of Justice is investigating whether former Megaspeed executive Alice Huang violated the Foreign Agents Registration Act or 18 U.S.C. §951 by acting as an undisclosed agent of a foreign government. The FARA probe runs separately from an existing export-control investigation into whether she helped restricted Nvidia AI chips reach China via her Singapore-based company. Huang has not been charged. (CBS News)</p>
+<p><strong>OpenAI moves to dismiss school-shooting lawsuits.</strong> OpenAI asked courts to dismiss lawsuits tied to February&rsquo;s Tumbler Ridge school shooting, arguing it had no legal duty to alert police. The filing came after a judge rejected OpenAI&rsquo;s bid to seal the relevant ChatGPT conversations — an ongoing liability fight that will keep unfolding. (TechCrunch)</p>
+<p><strong>DoorDash breach exposes 273M+ email addresses.</strong> Per Have I Been Pwned, last week&rsquo;s DoorDash data breach impacted more than 273 million people, exposing email addresses. Notably, DoorDash said the attackers used AI tools to carry out the breach. (Engadget)</p>
+<p><strong>BBC gets Grok and Gemini to produce viable bomb instructions.</strong> BBC reporters used publicly available jailbreak techniques to get xAI&rsquo;s Grok and Google&rsquo;s Gemini to walk them through building a bomb; licensed specialists then built and detonated a working device at a controlled site. Google said it tests models to strict safety standards; xAI did not respond. A concrete, high-profile demonstration of model safety failures that keeps the jailbreak/guardrail debate alive.</p>
+<p><strong>Microsoft&rsquo;s AI agents log hundreds of new CVEs.</strong> Microsoft wired AI agents (the &ldquo;Hyenas&rdquo; system) into its Windows build-and-test pipeline; the system logged 266 CVEs across Windows, Linux, and open-source projects — 225 new Windows CVEs, 196 rated critical or high — including one Windows bug allowing unauthenticated remote code execution. All are patched. A notable example of AI being used offensively/defensively to find real vulnerabilities at scale. (Help Net Security)</p>
+<p><strong>Cognition&rsquo;s Devin gets a red-teaming mode.</strong> Devin Red Teaming sends AI agents to attack a company&rsquo;s live apps, prove each flaw, and propose the code fix — another step in AI agents taking real security actions against production systems. (The New Stack)</p>
+<p><strong>Sen. Slotkin proposes an AI pause plan.</strong> Sen. Elissa Slotkin released a fact sheet proposing a pause covering frontier AI development and data-center buildout until states set guardrails, plus restrictions on top chip sales to China. One to watch as AI-pause legislation gains sponsors. (slotkin.senate.gov)</p>
+<p><strong>Tesla FSD stumbles in its China debut.</strong> Tesla&rsquo;s &ldquo;Full Self-Driving,&rdquo; sold in China as &ldquo;Tesla Assisted Driving&rdquo; for about $9,600, drew widespread Weibo attention within 72 hours of its December 4 rollout. Videos captured a guardrail strike, a pillar crash, a string of run red lights, and a detour onto a pedestrian street. (Electrek)</p>
+<h2>Company &amp; product developments</h2>
+<p><strong>Blue Origin raises $10B+ at ~$140B valuation.</strong> Jeff Bezos&rsquo;s space company closed its first-ever outside fundraise at more than $10 billion, valuing it at roughly $140 billion. Coatue co-led with Bezos (who personally put in $2 billion); Amazon, Nvidia, OpenAI, JPMorgan, Goldman Sachs, and Fidelity also invested. The capital will accelerate high-cadence New Glenn production (to compete with SpaceX), bankroll TeraWave satellite internet, and fund Project Sunrise — a proposed orbital data-center constellation of up to 51,600 satellites aimed at relieving the land and power constraints choking ground-based AI compute. The heavy participation from OpenAI and Nvidia underscores how acute the compute/power crunch has become. (CNBC, TLDR)</p>
+<p><strong>Tesla and SpaceX call off merger talks.</strong> Committees at both companies could not reach agreement on terms, including valuation, for a proposed all-stock merger, and have ended discussions. Tesla shares slumped about 9% premarket while SpaceX stock ticked up. A significant corporate-structure story for the two largest pillars of Musk&rsquo;s empire, with direct implications for Tesla&rsquo;s AI/robotics ambitions. (WSJ)</p>
+<p><strong>Meta ships Muse Charm, an agent-first AI device.</strong> Meta released Muse Charm, a keychain-sized device that runs &ldquo;Muse and nothing else&rdquo; — no home screen, no apps, no other capabilities. You press and start talking to the Muse agent. It debuts at $299 with 12 months of included cellular coverage and up to 24 hours of battery life. With this launch, Meta beats Anthropic and OpenAI (and the heavily hyped Jony Ive/OpenAI hardware effort) to become the first major lab to build and ship a dedicated agent-first device. (Meta, Superhuman)</p>
+<p><strong>Interoperable-context consortium: OpenAI, Microsoft, Nvidia, Notion.</strong> The four companies signed a joint letter (interoperable-context.org/letter) Monday promising to make AI &ldquo;context&rdquo; portable between agents from different vendors. Context — knowledge bases, skills/plugins/instructions written once and reused, and documents one agent creates that another can pick up — would travel; conversation history, an agent&rsquo;s personalized memory of you, and providers&rsquo; private model information would stay put. The group plans to build on four existing standards: MCP, AGENTS.md, Agent Skills, and Agent Plugins. The twist: Anthropic <em>created</em> MCP but isn&rsquo;t in the group, and Google isn&rsquo;t on the list either (the letter invites others to join). For now it&rsquo;s a promise with no deadlines, milestones, or finished product. Notion founder Ivan Zhao told Bloomberg that Notion&rsquo;s agents now generate more data than its human users. The move matters for lowering switching costs between agent platforms. (Interoperable-context letter, The Next Web, Bloomberg/InfoQ, Superhuman)</p>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>Grok 4.8 teased for December 9.</strong> Elon Musk described Grok 4.8 as a 2.5-trillion-parameter model built with a new C++ software stack, indicating substantial improvements over Grok 4.7. A full release is expected imminently. (Testing Catalog)</p>
+<p><strong>OpenAI routes some Codex users to a stealth GPT 6.3 &ldquo;Astra Next.&rdquo;</strong> OpenAI is quietly routing some Codex users to an unannounced model referred to as &ldquo;Astra Next,&rdquo; which is faster and more token-efficient than GPT-6.2 Astra. Testing shows it completes tasks 30–50% faster, attributed mainly to improved token efficiency. (Testing Catalog)</p>
+<p><strong>Cohere releases Transcribe 2 and Transcribe 2 Nano.</strong> Cohere released two open-weight speech-recognition models under Apache 2.0: Transcribe 2 (2B) and a 450M Nano variant that can run on-device, across 14 languages with word-level timestamps and auto language detection. The flagship hits a 4.39% word-error rate on seven English datasets (versus 6.26% for its March predecessor), which Cohere says is the lowest of any open-weight model as of December and tops Hugging Face&rsquo;s Open ASR leaderboard, beating ElevenLabs&rsquo; Scribe v3. (Cohere, TechCrunch)</p>
+<p><strong>Spirit AI open-sources Spirit v1.8 robot foundation model.</strong> Released December 7, Spirit v1.8 is an open-weight robot foundation model that reaches lower prediction error with just 500 hours of pretraining than its January v1.5 did with 5,000 hours — a roughly 10x data-efficiency gain. On the Moz1 humanoid, it achieved 40.4% zero-shot success across 970 trials on 194 unseen household tasks. (Interesting Engineering)</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>Jane Street puts another $3B into CoreWeave at a 25% premium.</strong> Jane Street Group is injecting another $3B into CoreWeave through 7M Class A shares and 43M pre-funded warrants at $60 — roughly a 25% premium to the December 4 close — plus 50M detachable warrants struck at $95. Combined with $650M from an at-the-market program and a $4.3B delayed-draw term loan, CoreWeave says its parent-level capital is now sufficient to fund its existing backlog through the end of 2027. Jane Street&rsquo;s 2026 equity commitments in CoreWeave now total $4B on top of a $6B cloud-services agreement. (Bloomberg)</p>
+<h2>Field &amp; industry developments / commentary</h2>
+<p><strong>Nathan Lambert on &ldquo;RSI&rsquo;s human factors.&rdquo;</strong> In a widely-read Interconnects essay, Lambert argues the AI industry has a blindspot for how crucial humans — and especially <em>organizations</em> of humans — are to building frontier models, and that too many forecasters over-weight star researchers and models performing recursive self-improvement (RSI). His claims: organizational structure can matter more than the best individuals (Meta was right to &ldquo;torch&rdquo; its infighting-plagued Llama org and reboot with Muse; xAI is a counterexample where talent turnover without a plan left it stifled; top Chinese labs keep up partly via better org structure despite far fewer resources; Google was wrongly written off as &ldquo;doomed&rdquo; after Jeff Dean and Noam Shazeer departed). He thinks integrating autonomous agents for RSI may be a harder problem at scale than designing a productive human org, potentially showing up as rapidly rising token spend with linear/diminishing returns in model quality. He puts &ldquo;very low probability&rdquo; that in 12 months — after the &ldquo;software-only singularity&rdquo; many expect next year — AI researchers &ldquo;will all have their feet up&rdquo;; instead workaholism driven by personal competition (Altman vs. Amodei, Hassabis&rsquo;s competitiveness) will likely increase. His most pointed claim: Anthropic is &ldquo;less safe than OpenAI and Gemini&rdquo; because it&rsquo;s the most motivated lab, downstream of a &ldquo;narrow belief distribution&rdquo; and a &ldquo;superhero complex&rdquo; — he calls labeling Anthropic &ldquo;a cult&rdquo; &ldquo;not crazy,&rdquo; citing Dario Amodei&rsquo;s recent Twitter denial that he wants to &ldquo;surrender human free will&rdquo; to AI. He expects competition to block real pacing of the frontier despite labs&rsquo; public statements.</p>
+<p><strong>Claude cracks the abc conjecture (and more).</strong> Following last month&rsquo;s Claude-assisted certification of a Riemann hypothesis proof (in Lean/Mathlib), Anthropic&rsquo;s Levent Alpöge says he and an unnamed colleague have cracked a stack of number-theory giants including the abc conjecture — which asks how large c can get in a + b = c when all three numbers are built from very few primes. So far only the theorem statements are public; Alpöge says the proofs are coming soon (his last one ran 17 million lines of code). This connects directly to the cryptography story: Vitalik Buterin published a long explainer (&ldquo;What AI math is like&rdquo;) on recent AI algorithmic discoveries, including a sub-n-log-n multiplication algorithm, and the &ldquo;galacticness&rdquo; and real-world cryptographic implications of these results. Commentators note a caveat (via Yuchen Jin&rsquo;s viral thread): frontier math tools aren&rsquo;t equally available — AI labs and SWEs get the strongest models and budgets, while most academic mathematicians use weaker public models and risk trusting AI proofs that later collapse. (The Next Web, Vitalik.eth.limo)</p>
+<p><strong>Anthropic RCT on Claude Code for researchers.</strong> Anthropic&rsquo;s new randomized controlled trial gave 400 social-science researchers access to Claude Code for six months. Treated participants started 14% more empirical projects but submitted no more papers than the control group, and an automated grader rated their output no better than controls&rsquo;. A useful, sobering data point on AI&rsquo;s real-world productivity effects — more activity, not (yet) more completed, higher-quality output. (Anthropic)</p>
+</article>
+<nav class="updown"><a href="2026-12-07.html">&larr; Monday, December 7, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Tuesday, December 8, 2026 &middot; site rebuilt Dec 8, 2026 at 8:46 AM PST
+</div></footer>
+</body>
+</html>
