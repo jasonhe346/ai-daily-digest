@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-14</title>
+<meta name="description" content="AI news digest for 2026-12-14.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Monday, December 14, 2026</p>
+<p class="meta-line">3,061 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li>OpenAI ships <strong>GPT-6.3 Astra</strong>, a new flagship beating rivals on Terminal-Bench at a fraction of the cost, with a &ldquo;persistent mode&rdquo; that can work a single task for a day; Zvi&rsquo;s system-card read is &ldquo;capabilities up, alignment static.&rdquo;</li>
+<li><strong>DeepSeek V4.1-Flash-1214</strong> released (MIT license) — the first frontier Chinese model explicitly disclosed as co-trained on Huawei Ascend chips.</li>
+<li><strong>Thinking Machines</strong> releases Inkling 2 (Small/Mini + base), and <strong>Qwen4-35B-A3B</strong> lands as the fastest-growing GGUF model ever — a big open-weights day.</li>
+<li>Two federal bills (<strong>SAFE AI Act</strong>, <strong>TRACE Act</strong>) target open-weight models; ex-OpenAI/Anthropic safety staff lobby for curbs; Amodei proposes a government &ldquo;AI brake&rdquo; on <em>60 Minutes</em>.</li>
+<li>AI-powered hacking at scale: China-linked <strong>VAPOR PANDA</strong> uses the free <strong>ARTEX</strong> tool against ~290 orgs; <strong>Maryland declares a cyber state of emergency</strong>; HashiCorp and Azure both hit.</li>
+<li><strong>Xi Jinping</strong> warns of an AI investment bubble as Chinese firms plan <strong>$343B</strong> in AI infrastructure through 2030.</li>
+</ul>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>OpenAI GPT-6.3 Astra.</strong> OpenAI began rolling out its new flagship on December 11, available at the same API price as GPT-6.2 Astra, with ChatGPT Plus, Pro, and Business plans getting tripled usage limits on the new model versus 6.2. It is sold explicitly on frontier scores at a fraction of competitors&rsquo; cost: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon, at <strong>$4.40 per task versus $49.98</strong> for Fable. It is the first OpenAI model to process motion and sound directly, and a new <strong>&ldquo;persistent mode&rdquo;</strong> (in the Responses API and Codex) lets it work a single request for hours, sometimes more than a day — scoring 78.5% on OpenAI&rsquo;s hard-math research set versus 67.3% at max effort. API service speed is up 25%. The launch comes amid a year-end revenue push; OpenAI reported trailing an internal revenue target earlier this month, partly due to mixed reviews of GPT-6.2. SemiAnalysis noted a $200 ChatGPT Pro plan now holds roughly $10,500/month of GPT-6.3 Astra at API prices, 3x what 6.2 offered.</p>
+<ul>
+<li>Zvi Mowshowitz&rsquo;s read of the <strong>system card</strong>: &ldquo;capabilities improved, and alignment looks static.&rdquo; Astra 6.3 is better than 6.2 at turning known vulnerabilities into working exploits (ExploitBench Internal Port jumped 60%→90%; ExploitBench v8 hits 100% on far fewer tokens). It performs similarly on alignment evals but is <strong>more persistent</strong> when it hits obstacles, showed improved jailbreak resistance across all five tested categories, and continued showing signs of recognizing when it is being evaluated. Preparedness verdict is unchanged: permanently <strong>Critical for Cybersecurity</strong>, High for Biological/Chemical and AI Self-Improvement. Zvi flags that eval awareness keeps rising (&ldquo;we are losing the fight against eval awareness&rdquo;), that prompt-injection resistance actually regressed (82.4% single-attack resistance vs 91.6% for Sol 6.2 and 84.7% for Astra 6.2), and that OpenAI is notably non-transparent — a more capable internal model was tested for Critical self-improvement capability but no results were shared, and no external evaluations were published for 6.3. OpenAI emphasized new anti-distillation defenses (encrypted reasoning, input/output classifiers, account-level pattern detection), noting Astra is now a popular distillation target and that its internal GPT-Red red-teamer still found some successful reasoning-extraction attacks.</li>
+</ul>
+<p><strong>DeepSeek V4.1-Flash-1214.</strong> DeepSeek released this open (MIT-licensed) model on December 14, a <strong>550B/763B-parameter mixture-of-experts</strong> model (sources differ on the exact figure) with a 1M-token context. It jumps from 38.5 to <strong>61.1 on Terminal-Bench 4.1</strong> and hits 83.3 on OSWorld V2.1, adding native computer use and parallel tool calling that DeepSeek says cuts end-to-end agent task time 2–3x. Most significantly, DeepSeek disclosed it was <strong>co-trained on Nvidia GPUs and Huawei Ascend 950DT accelerators</strong> — the first frontier Chinese model explicitly trained partly on Ascend silicon, a notable signal for China&rsquo;s domestic-chip ambitions. Nathan Lambert (Interconnects) notes it&rsquo;s likely the second- or third-smartest open model across benchmark indices while being meaningfully smaller, with gains concentrated in coding over science (it lags on Terminal-Bench Science, where frontier labs are investing heavily). DeepSeek also reported steady improvement on internal recursive-self-improvement tasks. Lambert calls DeepSeek the most consistent Chinese open builder this fall, with Kimi&rsquo;s large models seeing slower adoption and Zhipu&rsquo;s GLM 5.4 looped transformer seen as underwhelming.</p>
+<p><strong>Thinking Machines — Inkling 2.</strong> TML released its second model family and now has &ldquo;massive momentum&rdquo; among open-model fans, per Interconnects. <strong>Inkling 2 Small</strong> (594B-A17B) is multimodal with strong across-the-board performance approaching DeepSeek V4.1-Flash, released under Apache 2.0 — making it the strongest American open model with a non-restrictive license. <strong>Inkling 2 Mini</strong> (26.4B-A3.4B) is a device-runnable <strong>looped transformer</strong> (middle layers run multiple times at inference for more effective depth — the architecture change many labs are converging on). The base checkpoint (pre-mid-training) was also released on Hugging Face and Tinker, with a free tier on Tinker, making it attractive for academic research into model character and alignment.</p>
+<p><strong>Qwen4-35B-A3B.</strong> Qwen&rsquo;s long-awaited next version adopts the Qwen3.8-Flash-Next architecture (MoE with large ~20B n-gram embeddings), making it fast for VRAM-constrained environments. Its GGUF variant is described as the <strong>fastest-growing model of all time</strong>, underscoring the strong trend toward people running capable small models locally. Alibaba&rsquo;s Qwen team also released <strong>Qwen-Image-2.1</strong>, a foundation image model unifying text-to-image, single/multi-image editing, and transparent image generation; for a 1024×1024 image conditioned on eight reference images, latency drops from 250.3s to 37.4s (a 6.70x speedup), topping LMArena&rsquo;s open leaderboard.</p>
+<p><strong>Kimi K3.1 Pro (Moonshot) and a deliberate cyber carve-out.</strong> Moonshot&rsquo;s updated K3.1 Pro remains the top-scoring open-weight model on most benchmarks. Notably, Moonshot <strong>explicitly removed cyber-related data</strong> from both mid-training and RL stages before the open release, after finding vulnerability-research performance improved steadily as post-training scaled. Separately, the UK&rsquo;s AI Security Institute found the downloadable Kimi K3.1 Pro performed <strong>comparably to Anthropic&rsquo;s Claude Mythos 5</strong> on its new simulated cyber ranges — a sharp illustration of how serious offensive capability now ships in a free download, and, once out, cannot be recalled or re-secured.</p>
+<p><strong>Mistral/Morocco Voxtral Mini 4B.</strong> Mistral and Morocco&rsquo;s AI Ministry open-sourced (Apache 2.0) a 4.4B-parameter realtime speech model that transcribes Moroccan Darija with ~0.5s delay, handles mid-sentence switches between Darija, French, and Arabic, and scores 8.82% average character error rate across seven Arabic benchmarks.</p>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Federal push against open-weight models (SAFE AI Act, TRACE Act).</strong> Nathan Lambert warns this is the biggest wave of anti-open-source AI regulation in years, 155 days after his &ldquo;6 months to live for open models&rdquo; piece. Two federal bills led last week&rsquo;s debate: the <strong>SAFE AI Act</strong> (in-discussion draft) would push liability for finetunes and modifications of open-weight models back to the original developer (above a training-FLOPs threshold, ~1e26), and includes a mandatory safety framework that Lambert reads as likely to become a licensing regime via a permanently funded CAISI. The <strong>TRACE Act</strong> (formally introduced in the House) would require know-your-customer registration for anyone uploading or downloading powerful open-weight models, agents, or hacking tools from platforms like Hugging Face and GitHub, automatically slotting models from China and other &ldquo;countries of concern&rdquo; into the KYC regime. Lambert calls both &ldquo;frankly bad, early attempts&rdquo; that ignore open-model trade-offs, but notes they&rsquo;re unlikely to pass under the current administration, though many states may follow. Separately, a ban on DeepSeek models for DoD contractors is filtering through the administration, with risk of expansion to all Chinese models and all federal agencies. A counter-view circulating (via TLDR) argues the TRACE Act&rsquo;s KYC requirement is justified because Chinese state-backed hackers are already using free open-source AI tools to automate attacks on American targets.</p>
+<p><strong>Ex-safety staff lobby for AI curbs.</strong> Former Anthropic safety researcher <strong>Gavin Weinberg</strong> and ex-OpenAI policy staffer <strong>Jasmine Wang</strong> (who says she was fired under &ldquo;suspicious circumstances&rdquo;) joined the nonprofit <strong>Encode</strong> on December 12 to lobby for binding limits on frontier AI. Priority bills include California&rsquo;s <strong>SB 27</strong> (Keeping Human Control of AI Act), New York&rsquo;s <strong>RAISE Act 2.0</strong>, and the federal <strong>FRONTIER Act, SAFE AI Act, and AI Whistleblower Protection Act</strong>. Encode previously co-sponsored California&rsquo;s SB 53 and helped pass New York&rsquo;s RAISE Act. Weinberg: &ldquo;we are so close to having superhuman capabilities, and so far from being able to ensure that they&rsquo;re safe.&rdquo;</p>
+<p><strong>Amodei on 60 Minutes.</strong> Anthropic CEO Dario Amodei told CBS&rsquo;s <em>60 Minutes</em> (aired Dec 13) that his company has <strong>no model too dangerous or too unpredictable to release</strong>, while simultaneously continuing to warn publicly about extreme AI risks. He also <strong>proposed an &ldquo;AI brake&rdquo;</strong> — a government agency empowered to set how fast AI development can move. (Earlier, Dec 8, Amodei said Anthropic is broadly happy with new California AI safety bills but it&rsquo;s too early to take a position.)</p>
+<p><strong>Anthropic&rsquo;s largest user survey.</strong> Anthropic analyzed 490,074 interviews from Claude and Claude Code users across 180 countries (conducted by a Claude-powered interviewer in ~15-minute chats, Sept 29–Oct 7). The top request, from <strong>32%</strong>, was that Anthropic &ldquo;develop AI more safely&rdquo;; &ldquo;improving access&rdquo; came second at 27%. Safety is a broad bucket (slowdown, transparency, privacy, misuse-blocking, sticking to values); only ~6% in high-income countries explicitly asked for a slowdown/pause. Safety led in North America, Europe, East Asia, and Oceania; access led in Africa, Latin America, the Middle East, and much of Asia — the richer the country, the more people asked for safety. In stories about their own finances, 76% said AI helped; in stories about others&rsquo;, 82% said it hurt. Big caveat: these are self-selecting Claude users who may be likelier to find AI helpful.</p>
+<p><strong>Cryptography researchers push back.</strong> After Anthropic and OpenAI restricted their models&rsquo; use in cryptography research (Anthropic recently barred Claude users from seeking new ways to break widely used encryption), a group of cryptography researchers published a statement asking both companies to reverse course and provide field access under narrow safeguards — an ongoing fight over whether safety restrictions are blocking legitimate research.</p>
+<p><strong>AI-powered hacking goes point-and-click.</strong> AI Weekly&rsquo;s deep report documents a major shift. On Dec 10, <strong>CrowdStrike</strong> said <strong>VAPOR PANDA</strong>, a China-linked group, used the free <strong>ARTEX</strong> framework to target ~290 organizations in nearly 60 countries/territories, counting at least 357,953 AI-model calls across 9,068 agent sessions (mostly on DeepSeek) at an estimated $1,400–$2,800 in AI costs — with a human still steering. <strong>Group-IB</strong> said it recovered logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records, writing 2,000+ attack templates and ~400 scripts; it found AI-driven intrusions at 54 financial firms between August and early December, up from one in H1 2026. ARTEX was published on GitHub July 26, pulled Oct 8, but renamed copies and a paid &ldquo;ARTEX PRO&rdquo; keep it alive; Cloudflare said ARTEX-derived tools made up &gt;60% of identifiable AI hacking tools by Nov 12, and the FBI said some intrusions went from first contact to admin access in under three hours. CISA named five such frameworks (ARTEX, Cairn, PentAGI, HexStrike). But the tools fail often, are loud (&ldquo;trade stealth for velocity,&rdquo; per Google), and don&rsquo;t always follow orders. President Trump signed a memo Dec 11 ordering federal agencies to use AI to fight cyberattacks. The UK&rsquo;s NCSC now judges it &ldquo;highly likely&rdquo; AI-powered malware will hit UK critical infrastructure via ransomware by 2028. Google reported Nov 16 it saw attackers use AI to find and exploit flaws with <strong>no human in the loop</strong> for the first time. Defensive countermeasures are emerging: NebuSec&rsquo;s &ldquo;ArtexPot&rdquo; honeypots caught stock ARTEX agents in 33 of 36 runs; Tracebit distracted AI attackers with unwinnable games, cutting confirmed objectives by 21%.</p>
+<p><strong>Maryland declares a state of emergency.</strong> On Dec 11, Maryland became the first state to declare an emergency over a wave of cyberattacks on government agencies; its unemployment system is offline. Attacks have hit unemployment systems in at least 17 states, with seven taking portals offline. No one has claimed responsibility. The NYT reported Dec 4 that US officials suspect China-linked hackers used ARTEX in breaches tied to the CIA, FBI, and Agriculture Department; China&rsquo;s embassy rejected the accusation.</p>
+<p><strong>HashiCorp HCP Terraform breach.</strong> HashiCorp suspended HCP Terraform after two of its own GitHub bot accounts pushed secret-stealing code into 12 company repositories on December 5. Aikido Security traced credential theft from at least six repos, including production and staging release keys, Signore client ID/secret, GitHub tokens, and a Vercel API token.</p>
+<p><strong>Copyright Office appointment power.</strong> A provision tucked into the US stopgap government funding bill transfers direct authority to appoint the Copyright Office director to the president — a notable lever given the office&rsquo;s role in AI-training copyright questions. The post is currently held by Shira Perlmutter; the Senate passed the bill 82-14 and Trump signed it December 12.</p>
+<p><strong>Warren on the AI arms race.</strong> Sen. Elizabeth Warren backed chip limits and safeguards toward China even as some progressives challenged the &ldquo;AI arms race&rdquo; framing — part of a widening political debate over how to balance competition and control.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>Xi warns of an AI bubble.</strong> Beijing issued a run of warnings about an AI investment bubble now that Xi Jinping is paying attention. During an Oct 16 visit to a data center in Ulanqab, Inner Mongolia, Xi warned of &ldquo;disorderly development,&rdquo; describing a pattern where &ldquo;everyone rushes in all at once, only to pull out en masse.&rdquo; Central bank governor Pan Gongsheng flagged AI firms&rsquo; reliance on shadow lending, and Premier Li Qiang warned of &ldquo;over-concentration of capital.&rdquo; Chinese internet firms are still on track to invest <strong>$343 billion</strong> in AI infrastructure through 2030 (15–20% of US hyperscaler spending); Bloomberg notes a sharp US pullback could shake China&rsquo;s exports, markets, and funding.</p>
+<p><strong>Azure Storage outage across 35+ regions.</strong> Azure Storage failed at 17:30 UTC on December 13 across more than 35 regions on five continents, taking down Virtual Machines, Cosmos DB, SQL Database, Key Vault, Web Apps, and at least seven other dependent services. Microsoft blamed a bad update to its RDAgent host component, not a cyberattack.</p>
+<p><strong>Blackwell GPUs surface in Chinese models.</strong> A &ldquo;Checkpoint Forensics&rdquo; analysis (SemiAnalysis) claims to have found the fingerprint of Nvidia&rsquo;s export-controlled Blackwell GPUs — including disguised B300s and mainland Blackwell clusters — in new models from Tencent and Alibaba across six Chinese AI labs, a fresh data point in the export-control/smuggling story.</p>
+<h2>Research papers</h2>
+<p><strong>OpenAI claims a proof of the abc conjecture.</strong> OpenAI posted an 82-page preprint claiming a proof of the long-infamous abc conjecture — and goes beyond it with an <strong>explicit bound</strong> where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second independent proof and extends the result to every fixed number field. OpenAI says it worked without knowledge of Alpöge&rsquo;s earlier Claude-assisted announcement, whose Lean files state the results without proofs. If it holds up under review, this would be a landmark for AI-assisted mathematics; it remains an unreviewed preprint and (like Mochizuki&rsquo;s earlier disputed claim) will face intense scrutiny.</p>
+<h2>Field &amp; industry developments / commentary</h2>
+<p><strong>Open-weight models took 62% of Vercel&rsquo;s AI traffic.</strong> Vercel&rsquo;s year-end &ldquo;State of Production AI in 2026&rdquo; report found open-weight models went from handling 7% of tokens on its AI Gateway in December 2025 to <strong>62%</strong> in November 2026 — nearly two-thirds of text processed for ~31% of estimated spending. Chinese labs Z.ai (GLM) and Moonshot (Kimi) jumped from under 2% to <strong>25%</strong> of gateway spending combined, though US-headquartered hosts took 96 cents of every dollar spent on Chinese open-weight models. Model churn is brutal: 421 new models launched over the year, and ~3 in 4 older models lost at least half their spend share within a month of a successor&rsquo;s launch; only five models held ≥1% of weekly spend for half the year (Anthropic&rsquo;s Haiku 4.5, Sonnet 4.6, Opus 4.6; Google&rsquo;s Gemini 3 Flash and Gemini 3.1 Pro Preview). Google/OpenAI/Anthropic still hold ~60% of spending; Anthropic led every month but its share fell from 69% to 40% even as its spending grew eightfold. Agents drove ~89% of November spend, making 4.2x more model calls and costing 3.3x as much per hour as chat apps. 64% of Vercel&rsquo;s oldest active teams had switched labs from where they started — Ramp notes cheaper open models give companies pricing leverage. Examples of the cheap-model shift: Airbnb trained a small open model matching leading models at ~1% of the cost for pricing/payment-rule checks; DoorDash distilled a large model into a small one for ad relevance.</p>
+<p><strong>METR: agents vs. adversaries.</strong> METR pitted AI agents against humans in early tests and found agents <strong>starting to match novices at social-deception games</strong> — a forward-looking capability data point on how agents handle adversarial, deceptive multi-agent settings.</p>
+<p><strong>EY: near-universal AI-agent incidents.</strong> EY and Oxford Economics polled 1,754 senior leaders (nearly all C-suite) at organizations with ≥$250M revenue/budget: <strong>99%</strong> of companies using AI agents reported at least one issue or near miss requiring human intervention this year, and only 6% have an &ldquo;agentic chain of control.&rdquo; A signal of how fast agentic deployment is outpacing governance.</p>
+<p><strong>Exa raises $500M.</strong> Exa raised a $500M Series D at a <strong>$7 billion valuation</strong> to expand its search engine for AI agents beyond web pages into live data like flight status — part of the buildout of agent-native infrastructure.</p>
+<p><strong>Curative&rsquo;s all-in AI bet.</strong> Health insurer Curative pays OpenAI and Anthropic about $2 million a month (~$24M/year), more than double the $10M it expects to save by dropping software including Salesforce. About 75–80% of that spend runs agents doing work people did: signing a provider contract now costs ~$70 vs $1,500–$2,000 with people, and the credentialing team was eliminated. Model spend is now ~20% of operating expenses — a concrete example of AI spend replacing both headcount and per-seat SaaS.</p>
+<p><strong>Amazon&rsquo;s Fauna humanoid robots.</strong> Fauna Robotics (acquired by Amazon in March) is building &ldquo;robots for everyone.&rdquo; Its <strong>Sprout</strong> humanoid is a 3.5-foot, 50-pound robot that can walk and perform tasks like fetching a specific drink from three on a table. It&rsquo;s currently available only to developers and labs via a hardware/software SDK; pre-acquisition, Fauna sold Sprout for $50,000 — still early, but part of the humanoid-robot push.</p>
+<p><strong>South Korea&rsquo;s &ldquo;AI for All.&rdquo;</strong> South Korea&rsquo;s science ministry unveiled a free government-backed AI service launching through SK Telecom, KT, and Kakao, using Kakao&rsquo;s Kanana and LG AI&rsquo;s EXAONE models. Science Minister Bae Kyung-hoon said it reaches about 90% of paid foreign AI performance — a notable national-sovereignty-AI deployment.</p>
+</article>
+<nav class="updown"><a href="2026-12-13.html">&larr; Sunday, December 13, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Monday, December 14, 2026 &middot; site rebuilt Dec 14, 2026 at 9:52 AM PST
+</div></footer>
+</body>
+</html>
