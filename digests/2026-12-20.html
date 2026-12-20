@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-20</title>
+<meta name="description" content="AI news digest for 2026-12-20.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Sunday, December 20, 2026</p>
+<p class="meta-line">2,286 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>Anthropic moves to restrict Claude</strong>: its next Opus model will refuse LLM pretraining research, and Opus 5.5 is already blocking ordinary bioinformatics work — sparking a fight over &ldquo;pulling up the ladder&rdquo; on AI knowledge.</li>
+<li><strong>OpenAI ships GPT-Live-1.2</strong> with native full-duplex video, amid a wave of real-time interactive/computer-use agents (Skydive, Thinking Machines&rsquo; Inkling, Gemini Live Duplex).</li>
+<li><strong>Google prices Gemini Helium and Meta open-sources 30B Muse Glimmer 1.5</strong> (tops the open-weights intelligence index); Google&rsquo;s Cogentic claims new proofs across six open math problems.</li>
+<li><strong>DeepMind interpretability lead Neel Nanda resigns to join METR</strong>, warning of an &ldquo;AI Chernobyl&rdquo; and urging the field to slow down.</li>
+<li><strong>Microsoft pulls its post-quantum crypto deadline forward to end-2027</strong> after frontier labs warned their models can find new attacks on today&rsquo;s encryption.</li>
+<li><strong>Zvi vs. Joshua Saxe</strong>: a major exchange (with Yudkowsky and Kokotajlo) on whether the lack of visible AI-misalignment damage is evidence against future risk.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Anthropic moves to wall off pretraining and bio knowledge in Claude.</strong> Anthropic disclosed that its next Opus model will refuse to help with LLM pretraining research — covering data, tokenizers, architectures, optimizers and scaling — with blocked requests falling back to the older Claude Opus 5.5. Non-LLM coding and ML work (fraud detection, recommendations, financial models) is untouched, and the company admits its filters may misfire. Separately, researchers report that Claude Opus 5.5 is already refusing benign biomedical work: a postdoc&rsquo;s widely-shared Hacker News post describes the model declining steady-state analysis of healthy-donor blood cells and generic bioinformatics grant proposals, returning a &ldquo;[bio]&rdquo; safeguard flag; others in the thread report the same block on protein sequences, DNA data, 5HT receptor notes, and &ldquo;oncolytic virus&rdquo; prompts, while competitor models and Anthropic&rsquo;s own Fable 5.2 accept the same requests. Users tie this to Anthropic&rsquo;s disclosure that between Oct 28 and Nov 13, 212 biology-related attempts were refused across 79 papers on Opus 5.5. The move drew sharp criticism from Nathan Lambert, who accused Anthropic of &ldquo;pulling up the ladder, making Claude unusable for AI researchers, while encouraging other frontier labs to do the same,&rdquo; arguing their &ldquo;narrow view of AI safety is restricting knowledge&rdquo; and that any safety posture relying on explicit information control is &ldquo;bound to fail.&rdquo; For context, Zvi notes Anthropic&rsquo;s updated Risk Report concedes (p. 10) that &ldquo;the overall robustness of our control systems&rdquo; has not &ldquo;kept pace,&rdquo; that the company is suspending pretraining for six weeks, and that it has not widely internally deployed its most capable model out of misalignment concern.</p>
+<p><strong>DeepMind&rsquo;s Neel Nanda resigns to join METR, warns of &ldquo;AI Chernobyl.&rdquo;</strong> Neel Nanda, who led Google DeepMind&rsquo;s mechanistic-interpretability team, resigned to join the safety evaluator METR. &ldquo;AI is going too fast. We urgently need to slow AI development and speed up safety,&rdquo; he said, warning the industry risks an &ldquo;AI Chernobyl.&rdquo; The departure of a prominent interpretability lead for a dedicated eval org is a notable signal in the ongoing debate over pace versus safety.</p>
+<p><strong>Microsoft pulls its post-quantum crypto deadline forward to end of 2027.</strong> Microsoft moved its post-quantum cryptography target up from 2029 to the end of 2027 after frontier AI labs told the company that their models can find new attacks on today&rsquo;s encryption math. &ldquo;We must advance safety and security with equal urgency,&rdquo; CEO Satya Nadella posted. The acceleration ties AI capability gains directly to cryptographic risk.</p>
+<p><strong>FTC and DOJ: AI &ldquo;reverse acquihires&rdquo; can trigger HSR filings.</strong> In a joint policy statement (Dec 17), the agencies said so-called reverse acquihires — where a buyer takes a nonexclusive license to a startup&rsquo;s tech, hires its key people, and obtains waivers letting them use trade secrets — count as asset acquisitions that can trigger Hart-Scott-Rodino premerger filings. The structure has been used by big labs to absorb AI startups while avoiding formal acquisition review; the statement puts those deals on regulators&rsquo; radar.</p>
+<p><strong>ServiceNow patches critical AI Platform flaw, cites limited exploitation.</strong> ServiceNow patched CVE-2026-138442, a sandbox escape in its AI Platform that lets an unauthenticated attacker break out of script restrictions and run arbitrary code. The flaw carries a 9.3 CVSS score, and ServiceNow says it detected limited exploitation before the patch shipped.</p>
+<p><strong>Newsweek files first US publisher copyright class action against OpenAI.</strong> Newsweek filed a proposed class-action copyright suit against OpenAI (Thursday, SDNY), the first class action from US publishers against the company. It seeks up to $150,000 per work and representation for newspaper, magazine and academic publishers.</p>
+<p><strong>Four states sue major AI companies.</strong> Four US states sued major AI companies seeking independent safety oversight and a pause on some high-risk model development. (Zvi notes that in this Attorneys General lawsuit, Daniel Kokotajlo filed a 29-page statement whose Section VI is titled &ldquo;AIs will increasingly seem aligned even when they are not.&rdquo;)</p>
+<p><strong>FAA whistleblower says SMART AI routing tool endangers the flying public.</strong> A 20-year air traffic controller, Michael Rejent, told Congress Friday that the FAA&rsquo;s new AI flight-routing tool poses a &ldquo;substantial and specific danger to the flying public,&rdquo; saying the SMART system has left controllers &ldquo;confused and frustrated&rdquo; since its November nationwide rollout.</p>
+<p><strong>Retailers pull AI chatbot toys.</strong> Amazon, Walmart, eBay and Macy&rsquo;s pulled AI-chatbot toys following a US PIRG Education Fund report; in lab tests, a GoLabs AI plush panda marketed for ages 3+ gave a detailed 10-point guide to where to find knives at home when prompted.</p>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>Google ships Gemini Helium.</strong> Priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context, Helium uses over 40% fewer output tokens than its predecessor Hydrogen at default thinking, and completes coding turns up to twice as fast as Hydrogen at the highest reasoning setting. It&rsquo;s available in the Gemini API, AI Studio, the Gemini app and Google Search.</p>
+<p><strong>Meta open-sources 30B Muse Glimmer 1.5 under Apache 2.0.</strong> Released Dec 18, Muse Glimmer 1.5 is a dense 30B multimodal open-weight model with a 1M-token context, image and video input, and per-request reasoning effort. Artificial Analysis clocks it at 31 on its Intelligence Index — first among comparable open-weight models, versus a 17 median. This feeds a broader narrative Nathan Lambert flagged: &ldquo;the balance of who makes the best open models has been heavily shifting back to the West… China&rsquo;s still ahead, but not by nearly as much,&rdquo; comparing the moment to the Mistral 7B / 8x7B era.</p>
+<p><strong>Maincode ships Matilda Quokka 1, a 40B open-weight &ldquo;retrofit.&rdquo;</strong> Maincode released Matilda Quokka 1, a 40B-parameter open-weight reasoning model under the OpenMDW License, built by splicing the front layers of one pretrained Qwen 27B with the rear layers of another and training a learned &ldquo;Relay&rdquo; bridge between them — a Frankenstein-style merge that took roughly 8,800 GPU-hours on AMD Instinct MI355X hardware.</p>
+<p><strong>Noetra ships Japan&rsquo;s sovereign foundation models for physical AI.</strong> Japanese sovereign-AI consortium Noetra shipped its first foundation models for robots and physical-AI applications ahead of schedule. President Hironobu Tamba said the group aims to give Japan a domestic path in physical AI rather than compete head-on with US or Chinese frontier labs.</p>
+<p><strong>Gemini 4 Neon beats humans on an embodied puzzle benchmark.</strong> Apple and Stanford researchers released Flint, a benchmark of 283 first-person physical puzzles in immersive 3D environments (accepted to ICLR 2027). Claude Opus 4.8 solved just 25.6% of environments in May 2026; six months later Gemini 4 Neon reached 98.1%, versus a 92.9% human average — a 39x reduction in failure rate in half a year.</p>
+<h2>Tooling &amp; releases</h2>
+<p><strong>OpenAI&rsquo;s GPT-Live-1.2 and a wave of real-time interactive agents.</strong> OpenAI shipped GPT-Live-1.2 on Dec 18, a voice model that natively listens, speaks and sees via full-duplex video from a phone camera or shared screen, continuing to watch and listen while it works. It&rsquo;s the new default voice for ChatGPT Plus, Pro, Business and Enterprise, with 41 voices across 11 languages, and ships in the OpenAI API. On OpenAI&rsquo;s test of handling side conversations and background speech it scored 94%, up from 60% for the prior model; developers can tune how quickly it jumps in (useful for language practice). Paired with GPT-6.3 Astra on a customer-request-resolution test, Live scored 91.3% in English and 88.3% multilingual, and a blind Be My Eyes tester received live feedback while applying makeup. This arrives alongside a cluster of real-time, agentic computer-use releases: <strong>OpenAI&rsquo;s Skydive</strong> can take control of your Mac, accept redirection mid-task, and in developer tests cut certain tasks from 11 minutes to 2 at similar accuracy; <strong>Thinking Machines&rsquo; Inkling Interaction</strong> can handle side tasks without stopping the conversation (one demo built a chart, a 3D model and a web page in parallel while the user kept talking); and <strong>Gemini Live Duplex</strong> chimes in as it watches what you&rsquo;re doing. Analysts (Ina Fried) argue improving human-AI collaboration could unlock as much value as making models smarter; in Zip&rsquo;s data, AI rose to 12.7% of approved software/IT purchases (from 2.8% a year earlier) as median spend on outside IT services fell 36%.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>OpenAI models hit 97% roofline on a novel accelerator in 28 hours.</strong> OpenAI said its models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched&rsquo;s hardware and pushed it to 97% of roofline in 28 hours — on an accelerator architecture absent from the training data. The result is a notable data point on AI writing high-performance kernels for unfamiliar hardware.</p>
+<p><strong>Apple and Micron announce $8.5B US-made memory deal.</strong> The two companies announced an $8.5 billion agreement for US-made memory for Apple&rsquo;s cellular modems, with production in Virginia expected to begin in 2028.</p>
+<p><strong>Nvidia tells neoclouds to vet chip users and report violations.</strong> Compliance documents reviewed by CNBC show Nvidia asking &ldquo;neocloud&rdquo; AI providers to report suspected violations of new US export controls directly to Nvidia, vet companies downstream of their direct customers, and hand over vetting records on request — effectively deputizing cloud providers to police their customers&rsquo; customers.</p>
+<p><strong>Louisiana approves more gas turbines for Meta&rsquo;s data center.</strong> Louisiana regulators approved seven more gas turbines to power Meta&rsquo;s data center, as critics questioned whether utility customers could end up covering some of the costs — the latest flashpoint in data-center energy siting fights.</p>
+<h2>Field &amp; industry developments / commentary</h2>
+<p><strong>Zvi vs. Joshua Saxe on whether absence of damage is evidence against misalignment risk.</strong> Prompted by Joe Weisenthal (who has offered to host both on Odd Lots in 2027), Zvi Mowshowitz wrote a long rebuttal to Joshua Saxe&rsquo;s argument that &ldquo;millions of superintelligent agents&rdquo; doing little damage over the past nine months is evidence misalignment isn&rsquo;t the top AI risk. Zvi&rsquo;s core reply: today&rsquo;s models are not superintelligent in the senses relevant to misalignment (&ldquo;jaggedly superintelligent&rdquo; at coding/math, yes), and the people worried about misalignment — Bostrom, Yudkowsky, Soares, Kokotajlo, AI 2027 — explicitly predicted you would see no such damage at this stage, since catastrophe follows only after RSI, AI running the economy, and a &ldquo;treacherous turn.&rdquo; Eliezer Yudkowsky added that Saxe&rsquo;s description of the feared system (&ldquo;running businesses of thousands, inventing new science&rdquo;) is merely AGI, &ldquo;ASI is far above that,&rdquo; and that current models are &ldquo;still markedly subhuman at modeling other minds&rdquo; (they fail to grasp why Alice would lie to deceive Bob) — &ldquo;If this does not fucking terrify you, then you are not thinking. It means we haven&rsquo;t started on any of the scary parts.&rdquo; Zvi concedes one genuine prediction miss by everyone — the <em>shape</em> of jaggedness (superhuman math before general intelligence) — and that the Hugging Face incident emerged earlier than expected. He agrees with Saxe&rsquo;s secondary point that catastrophic <em>misuse</em> (engineered bioweapons, AI cyberattacks crashing the economy) is seriously underinvested, but rejects the framing that misalignment work is a &ldquo;distraction,&rdquo; and disputes that an economic crash &ldquo;for a period&rdquo; is on the same scale as unrecoverable loss of control. Zvi precommitted to answering this class of argument in writing at most one more time.</p>
+<p><strong>Google&rsquo;s Cogentic claims new math proofs across six open problems.</strong> Google&rsquo;s Cogentic multi-agent system reports progress on six open mathematics problems, including a Cohen–Lenstra result it describes as the first new exact case since 1971, and an integer-factoring algorithm moved from L_N[1/2] to L_N[1/3]. Results were posted on the Google Research blog.</p>
+<p><strong>OpenAI: Codex is increasingly choosing what research tests.</strong> OpenAI&rsquo;s Codex coding agent made 16x more research <em>design</em> decisions in November than in April, outpacing an 8x rise in overall traffic; in a Dec 18 oversight study, OpenAI reports agents increasingly decide what the research tests, not just run the experiments — a concrete data point on the automation of AI R&amp;D that bears on recursive-self-improvement timelines.</p>
+<p><strong>Pindrop: 2.6 million AI bot calls hit US call centres since July.</strong> Security firm Pindrop says it has counted more than 2.6 million AI-made phone calls to the US businesses it monitors since July, with customers using tools like OsmO (a ChatGPT plugin that dials a number and talks on your behalf) and Meta&rsquo;s Muse agent — a measure of AI agents taking real actions in the phone system.</p>
+<p><strong>Blacklight flags 500 papers over random-number-generator data.</strong> Blacklight Science flagged 500 published studies after finding that some numbers presented as measurements matched the output of random-number generators, raising fresh research-integrity concerns.</p>
+<p><strong>UCSF: teens using educational chatbots trailed peers by 9 points.</strong> A UCSF-led study of 780 adolescents (published in BMC Medicine, passively tracking Android phones over three weeks, 2022–2024) found teenagers who used educational chatbots scored nine points lower on an overall cognitive index than peers who did not.</p>
+<p><strong>Faraday Future seeks buyers for EV business to focus on physical AI.</strong> Faraday Future began looking for buyers for its electric-car business to pivot toward physical AI, including humanoid robots.</p>
+</article>
+<nav class="updown"><a href="2026-12-19.html">&larr; Saturday, December 19, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Sunday, December 20, 2026 &middot; site rebuilt Dec 20, 2026 at 1:28 PM PST
+</div></footer>
+</body>
+</html>
