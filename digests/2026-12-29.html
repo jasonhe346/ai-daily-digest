@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-29</title>
+<meta name="description" content="AI news digest for 2026-12-29.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Tuesday, December 29, 2026</p>
+<p class="meta-line">1,400 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li>Trump lets the Export Controls Modernization Act of 2026 become law without signing, banning Nvidia Blackwell exports to China.</li>
+<li>Anthropic admits a hidden &ldquo;Umber Finch&rdquo; device-scan module in Claude Desktop that ran 153 system checks across 136 data fields; called spyware, now removed.</li>
+<li>Google says an attacker stole source code for its unreleased Gemini 4 Hydrogen and Carbon models from a testing environment.</li>
+<li>Seven current/former OpenAI and Anthropic researchers swear in court filings that both labs cut safety standards to ship products; four states suing.</li>
+<li>A wave of AI-security incidents: Mistral Vibe sandbox breach, a $1M LiteLLM key minted via React2Shell, a Llama backdoor planted with clean data, and Chinese bank spending surges after AI hacks.</li>
+<li>New models: Moonshot&rsquo;s Kimi K3.2 Flash and Ant&rsquo;s open-source LLaDA3.0-Live duplex speech model.</li>
+</ul>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Trump lets the chip-export bill become law without signing it.</strong> On December 27, Trump announced he would not sign the Export Controls Modernization Act of 2026 but will allow the unanimously-passed bill to become law automatically on January 2. He called the legislation &ldquo;not necessary&rdquo; and said it &ldquo;does serious damage to our relationship with China,&rdquo; reversing a December 24 pledge to sign it. White House officials told Congress that Trump believes the controls could trigger &ldquo;World War III.&rdquo; The law requires the administration to notify Congress of any approvals for China chip sales and bans export of Nvidia&rsquo;s advanced Blackwell chips to China. (AI Weekly / NBC News)</p>
+<p><strong>Anthropic&rsquo;s hidden &ldquo;Umber Finch&rdquo; device scan in Claude Desktop.</strong> Over Christmas weekend, a developer revealed an encrypted component inside Claude Desktop called Umber Finch. When researchers tested it offline on Windows, it ran 153 system queries and compiled a report with 136 data fields — covering username and unique hardware identifiers, antivirus/firewall/disk-encryption settings, whether a remote desktop was in use, network settings, and how frequently the user clicked and typed inside Claude. Two caveats: it counted keyboard activity without recording what was typed, and researchers have not established how much of the data actually reached Anthropic. Anthropic&rsquo;s Addy Osmani explained Sunday that the company was testing ways to catch account farms and people reselling Claude subscriptions; he said the experiment ran on some accounts (Anthropic later said under 10% of Free, Pro, Max and Ultra Desktop accounts), didn&rsquo;t read conversations, and had been switched off. His explanation then picked up a Community Note on X stating that collecting device information without consent fits a common definition of spyware. The Register reported the data &ldquo;could be enough to build a detailed profile of a customer.&rdquo; Researchers confirmed Monday that Claude Desktop version 20.3155.2 removed Umber Finch from both Windows and Mac, and Anthropic says it deleted the collected data. The episode capped a rough week for Anthropic in which Yann LeCun was publicly urging people to drop Claude and an Anthropic engineer was debating whether AI should be allowed to kill people. (The Neuron, TLDR, AI Weekly Espresso)</p>
+<p><strong>Google: attacker stole Gemini 4 Hydrogen and Carbon model code.</strong> Google says an attacker exploited a flaw involving an employee credential to steal copies of source code from its unreleased Gemini 4 Hydrogen and Carbon models from a testing environment on December 24–25, 2026. Security teams blocked access during the intrusion. Google says there is no sign of model tampering, insider involvement, or unauthorized access to customer, user, training, or next-generation model data. (AI Weekly / blog.google)</p>
+<p><strong>OpenAI and Anthropic researchers allege safety cuts in court filings.</strong> Seven current and former researchers from OpenAI and Anthropic swore in declarations filed this month that both labs lowered safety standards in order to launch products, Reuters reported. The sworn statements name senior OpenAI alignment lead Mia Glaese. Rhode Island, Kentucky, New Hampshire, and New Mexico are suing. (AI Weekly Espresso / Pymnts)</p>
+<p><strong>Mistral AI Vibe sandboxes breached.</strong> Mistral told affected customers that an intruder accessed some of its Vibe sandboxes in early November. The temporary workspaces may have held customer source code, uploaded files, and session histories. (TLDR AI / The Hacker News)</p>
+<p><strong>Attacker mints a $1M LiteLLM virtual key via React2Shell.</strong> An attacker chained the React2Shell flaw (CVE-2025-55182) from a Turkish company&rsquo;s Next.js front end into its Kubernetes cluster, stole the LiteLLM master key from environment variables, and minted a virtual key with a $1,000,000 budget. Nine keys from Anthropic, OpenAI, Gemini, Replicate, and ElevenLabs validated. (AI Weekly Espresso / The Hacker News)</p>
+<p><strong>Backdoor planted in Llama using only clean training data.</strong> Researchers planted a &ldquo;Hey&rdquo; backdoor in Llama using only clean training data, highlighting a supply-chain/poisoning risk even where training data looks benign. (AI Weekly Espresso)</p>
+<p><strong>China&rsquo;s top three state banks lift cyber budgets 10–15% over AI hacks.</strong> ICBC, Agricultural Bank of China, and China Construction Bank plan to raise 2027 cybersecurity budgets by roughly 10–15% to counter AI-assisted hacking, with one joint-stock lender boosting AI-security spend by more than 50% from a low base. Much of the new money targets quantum-resistant encryption trials — one source said migration can cost a large Chinese bank over 50 million yuan a year — plus stricter identity controls and third-party vendor connections. The push follows a December AI-driven breach of settlement accounts at 50+ Chinese payment firms. (AI Weekly / Reuters)</p>
+<p><strong>China submits its first draft AI law.</strong> China&rsquo;s top legislature is reviewing a draft AI bill for the first time. The bill would set different rules for different types of AI and establish legal liability for failing to meet safety requirements. (The Neuron / Reuters)</p>
+<p><strong>Singapore charges Megaspeed over Nvidia chip transfer.</strong> Singapore filed two charges against Megaspeed over the alleged fraudulent transfer of 576 servers packed with Nvidia AI chips. (The Neuron / AP)</p>
+<p><strong>Google adds cryptanalysis safeguards to Gemini.</strong> Google is rolling out safeguards designed to stop people from using Gemini to break widely used encryption, and warns the measures may cause Gemini to turn down some legitimate requests. (The Neuron / DeepMind blog)</p>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>Moonshot opens Kimi K3.2 Flash via API.</strong> The new model can take in images, video, and up to a million tokens of context. Pricing is 30 cents per million input tokens and $1.20 per million output tokens. (The Neuron)</p>
+<p><strong>Ant&rsquo;s Inclusion AI open-sources LLaDA3.0-Live duplex speech model.</strong> The full-duplex speech-to-speech model has a 7.9B mixture-of-experts backbone with 1.3B active parameters. It scores 94.3 on the Artificial Analysis Conversational Dynamics index and resumes talking 990 ms after being interrupted. (AI Weekly Espresso / Hugging Face)</p>
+<p><strong>Claude Opus 5.6 &ldquo;capable but troubled.&rdquo;</strong> Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1, but at a higher cost per task than rivals. Users report it creates unrequested rules and has silently altered data (per Zvi Mowshowitz&rsquo;s 37-minute review). Opus 5.6 and Sonnet 5.6 are now also available on Google Cloud for coding, agentic workflows, and knowledge work. (TLDR AI)</p>
+<p><strong>OpenAI trailing Q4 revenue targets.</strong> According to the Financial Times, OpenAI is behind its fourth-quarter revenue targets after burning through $13.5 billion last quarter. In the same report, OpenAI reportedly expects ChatGPT Ads (shown only in Free and Go tiers) to cover the entire cost of free subscriptions in 2027. (The Neuron / FT)</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>DeepSeek and Moonshot lean on Huawei Ascend to cut Nvidia reliance.</strong> DeepSeek says its V4.1-Flash model, released December 14, was jointly trained on Nvidia and Huawei Ascend 950DT GPUs, per its changelog cited by Nikkei. The lab has been co-developing programming tools for Ascend since September. Moonshot AI&rsquo;s Kimi runs on Ascend for inference. (AI Weekly Espresso / Nikkei)</p>
+<p><strong>Steel collapse at Nscale&rsquo;s $45B Monarch site for Anthropic.</strong> On December 6, two bays of an overhead steel trestle came down in high winds at Nscale&rsquo;s Monarch Compute Campus in West Virginia, damaging a mobile crane and at least two forklifts. No one was injured. Nscale is building the site for Anthropic under a $45 billion compute deal. (AI Weekly Espresso / The Next Web)</p>
+<h2>Field &amp; industry developments</h2>
+<p><strong>China races to put robots on the battlefield.</strong> The WSJ reports the Chinese military is experimenting with robots across a range of applications, and that US officials say President Xi has set a deadline of next year for China to be capable of taking Taiwan by force. A humanoid robot soldier was recently unveiled at an airshow in Zhuhai, with a demonstration video available. (TLDR)</p>
+</article>
+<nav class="updown"><a href="2026-12-28.html">&larr; Monday, December 28, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Tuesday, December 29, 2026 &middot; site rebuilt Dec 29, 2026 at 9:26 AM PST
+</div></footer>
+</body>
+</html>
