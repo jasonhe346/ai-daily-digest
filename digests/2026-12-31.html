@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2026-12-31</title>
+<meta name="description" content="AI news digest for 2026-12-31.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Thursday, December 31, 2026</p>
+<p class="meta-line">2,711 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>NYT: SpaceX engineers covertly distilled Anthropic&rsquo;s Claude to train Grok for over a year; Anthropic cut off access, Musk says he cut <em>them</em> off.</strong></li>
+<li><strong>Google DeepMind hacked: attackers made off with code from Gemini models; Anthropic fended off similar attempts; Dario Amodei makes security Anthropic&rsquo;s top 2027 priority.</strong></li>
+<li><strong>NSA confirms AI-discovered mathematical weaknesses in widely used encryption (DSA, Diffie-Hellman, pairing-based and several elliptic curves), urging accelerated migration to post-quantum crypto.</strong></li>
+<li><strong>Anonymous ~100GB, 18-million-line AI-assisted proof of the Langlands program passes MIT-led audit so far.</strong></li>
+<li><strong>Grok 5 beta opens; new model wave includes Sand.ai&rsquo;s 482B MAGI-2 audio-video model, Qwen-Image-3.5, Qwen-Audio-4-Live, and Ant&rsquo;s LLaDA3.0.</strong></li>
+<li><strong>House Energy &amp; Commerce books Amodei, Altman, Pichai, Zuckerberg and Musk for a Feb 9 AI-guardrails hearing; Altman calls for a new federal AI agency; Trump lets the Export Controls Modernization Act become law without signing.</strong></li>
+</ul>
+<h2>Company &amp; product developments</h2>
+<p><strong>SpaceX covertly distilled Claude to train Grok.</strong> The New York Times (Grace Kay and Cory Weinberg) reported that last month engineers at Elon Musk&rsquo;s SpaceX and Tesla were told their access to Anthropic&rsquo;s models would be &ldquo;disabled effective immediately.&rdquo; According to six current and former employees, the engineers relied heavily on Claude for coding—but SpaceX engineers had also been covertly using Anthropic&rsquo;s models to train the Grok chatbot, a practice known as <strong>distillation</strong> (using one model&rsquo;s outputs to train another). Anthropic&rsquo;s terms of service, like most labs&rsquo;, prohibit it, and Anthropic had been stepping up enforcement. One project reportedly aimed to collect a million step-by-step examples of Claude solving coding problems and stopped at 100,000. When Anthropic&rsquo;s senior leaders learned the extent of it, they complained to SpaceX leadership, triggering the shutoff and the closure of projects involving hundreds of workers. The Times frames it as the latest round in a year-long cat-and-mouse game, with SpaceX finding new workarounds each time Anthropic cut it off. Musk also testified in court in April that his AI company had &ldquo;partly&rdquo; used distillation on OpenAI&rsquo;s models. Musk pushed back on X: &ldquo;To be clear, they did not cut us off, I cut them off,&rdquo; saying he restored access within days over a &ldquo;tainted data&rdquo; dispute, that Tesla signed a long-term agreement with Anthropic last week, and that the number of Anthropic coding examples was &ldquo;microscopic&rdquo; and &ldquo;irrelevant&rdquo; next to the ~130 trillion tokens Grok trains on. Commentators (including The Neuron and Zvi) note you cannot simply divide 100,000 by 130 trillion—a single coding example can be thousands of tokens, and distillation can work on a tiny fraction of tokens—so Musk&rsquo;s &ldquo;irrelevant&rdquo; claim is misleading. A notable wrinkle: Anthropic is paying SpaceX roughly <strong>$3.1 billion per month for compute</strong> (per Anthropic&rsquo;s IPO prospectus), and both sides appear to treat that as a distinct business relationship. Zvi&rsquo;s reading: American labs can&rsquo;t be as brazen about distillation as Chinese labs, Anthropic is getting better at detecting it, and SpaceX is trying to stay closer to the frontier.</p>
+<h2>Frontier models &amp; new releases</h2>
+<p><strong>Grok 5 beta.</strong> xAI/SpaceX opened a Grok 5 beta to select users for feedback, claiming it &ldquo;exceeds all publicly released frontier models on some real-world Tesla/SpaceX benchmarks&rdquo; and keeps improving. Zvi adds context from Musk&rsquo;s own posts: a new ~3.6-trillion-parameter model trained at roughly <strong>2.5e26 FLOPs</strong> (with &ldquo;lots of room for improvement&rdquo;), alongside a 1.8T Grok 4.8, with Musk &ldquo;fully defecting on maintaining interpretability&rdquo; by going &ldquo;full looping.&rdquo; Zvi is skeptical, saying there&rsquo;s no reason to believe unproven performance claims and that Musk is &ldquo;compute-rich and optimization-poor.&rdquo;</p>
+<p><strong>GPT-Ada / Voyager and signs of acceleration.</strong> OpenAI&rsquo;s new whitelist &ldquo;Voyager&rdquo; program gates access to its most powerful models, beginning with GPT-Ada. Per Zvi, raw ECI puts Ada at 177 vs 175 for GPT-6.3 Astra, with the latest model&rsquo;s ECI gain alone equal to nearly half of all of 2025&rsquo;s progress—evidence that OpenAI, like Anthropic, now sees acceleration. Noam Brown reported being especially impressed by the model&rsquo;s AI-research ability (it built new poker bots with innovative bet sizing). The model was issued a system card and remains &ldquo;high&rdquo; (not &ldquo;critical&rdquo;) threat level on biology. Zvi notes the whitelist is both a reasonable safety step and a competitive moat.</p>
+<p><strong>Sand.ai opens MAGI-2.</strong> Chinese startup Sand.ai released open weights (Dec 28, on Hugging Face) for MAGI-2, a 482-billion-parameter mixture-of-experts model (about 27B active per token) that generates native 1080p audio and video together in a single pass of up to 30 seconds. Inference requires eight 240GB GPUs.</p>
+<p><strong>Qwen-Image-3.5 and Qwen-Audio-4-Live.</strong> Alibaba&rsquo;s new image model can combine people, products, backgrounds and styles from up to 10 reference images in one request, and Alibaba says users can edit an image 100+ times while keeping untouched regions consistent. Separately, Qwen-Audio-4-Live is a voice model that listens while it speaks, letting users interrupt a reply to change a request; it uses pauses, intonation and context to distinguish a genuine interruption from a hesitation or acknowledgment.</p>
+<p><strong>Ant&rsquo;s LLaDA3.0-Air-Preview.</strong> Ant Group released an open vision-language model, LLaDA3.0-Air-Preview, that drafts several tokens at once and verifies them in a single pass without a separate draft model, reportedly running 3.27× faster on general tasks than one-token-at-a-time generation.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>OpenAI weighs going &ldquo;full vertical&rdquo; on chips.</strong> Semafor reports OpenAI&rsquo;s in-house &ldquo;Jalapeño&rdquo; inference chip is a crucial step toward lowering inference cost and raising margins. But the chips are only useful if powered and networked efficiently—OpenAI is leaning on faster, more energy-efficient optical connections in new data-center builds and designing increasingly around high-bandwidth memory.</p>
+<p><strong>Google expects to rival Nvidia&rsquo;s AI chip output in 2027.</strong> Two people familiar with Google&rsquo;s plans told Reuters that Google expects to roughly match Nvidia&rsquo;s AI chip <em>production</em> volume in 2027—though how much computing power those chips pack is a separate question. This lands amid Jensen Huang&rsquo;s battles with Washington probes.</p>
+<p><strong>Nvidia&rsquo;s neocloud compute buyback.</strong> Nvidia agreed to buy unused computing power from some of the companies (neoclouds like CoreWeave) that rent out its chips—a financing backstop for the buildout. The catch: if those data centers fall behind schedule, Nvidia could be off the hook.</p>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Google DeepMind hacked.</strong> Per Zvi (the week&rsquo;s biggest story, pending details), hackers breached Google DeepMind and got away with code from Gemini Carbon and Gemini Hydrogen. Google is not saying model weights were stolen—but is also not saying they weren&rsquo;t, likely because it doesn&rsquo;t yet know; the code alone could be damaging. AI Weekly&rsquo;s framing: an attacker used an employee credential to copy Gemini 4 code. Reuters reports Anthropic fended off similar hacking attempts around the same time and found no sign anything was taken. The episode prompted Dario Amodei to declare security Anthropic&rsquo;s <strong>top priority for 2027</strong>, with the company reallocating some of its best capabilities staff to security over recent months and planning to ramp further in January; Anthropic says it broadly supports legislation tying available AI R&amp;D compute to clear security milestones. Zvi&rsquo;s gut-check: if Google—with some of the best security on the planet—can&rsquo;t secure its most sensitive data, it bodes poorly for Anthropic and OpenAI, and undercuts the logic of racing if the results get stolen.</p>
+<p><strong>Anthropic&rsquo;s covert data-collection &ldquo;fraud prevention test.&rdquo;</strong> Anthropic ran a fingerprinting test in under 10% of Claude Desktop instances that collected device identifiers (machine IDs, hardware serials, TPM public keys—hashed locally), hardware details, OS/disk-encryption/antivirus status, network settings (including VPN/proxy use), region settings, device-setup info and the presence of specific tools. Anthropic says it did not read chats, documents or keystrokes, that all data will be purged, but conceded the code &ldquo;was broader than the test required&rdquo; and could have allowed access to data it did not collect. Addy Osmani posted an apology (which Pangram flagged as AI-written, drawing further mockery); Osmani says a human wrote it. Zvi calls it a permanent trust-loss moment that could expose Anthropic to FTC action, likening it to undisclosed anti-cheat software, and faults Anthropic for shipping it without disclosure or consent.</p>
+<p><strong>NSA confirms encryption weaknesses from AI math discoveries.</strong> The NSA advised accelerated migration to post-quantum cryptography for: DSA; deprecated Diffie-Hellman groups (such as IKE groups 22, 23, 24); Elliptic Curve Pairing-based cryptography; and cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (e.g., EC DH P-256, EC DSA P-256, Ed25519). DSA, the deprecated DH groups and pairing-based cryptography are described as most vulnerable and should be mitigated immediately. The weaknesses stem from mathematical discoveries made by AI labs; there&rsquo;s no public detail on how practical an attack would be or any reported exploitation. Relatedly, Zvi flags new math showing integer factorization reduces to finding Nash equilibria—meaning an efficient Nash solver could break RSA.</p>
+<p><strong>Feb 9 CEO hearing.</strong> The incoming House Energy and Commerce Committee (chaired by Pallone) has booked a February 9 hearing on AI guardrails and will haul in Dario Amodei, Sam Altman, Sundar Pichai, Mark Zuckerberg and Elon Musk. Miles Brundage calls it both a good sign and a sign of inadequate urgency (&ldquo;Wait for February? In this research environment?&rdquo;). Chuck Schumer has affirmed AI &ldquo;guardrails&rdquo; will be a top Congressional priority.</p>
+<p><strong>Altman proposes a federal AI agency.</strong> Sam Altman published a call for a new federal agency with a dual mandate—protecting people from catastrophic AI harms and ensuring broad access to benefits. His principles: it should focus only on the handful of companies building the most advanced systems and only on systems capable of catastrophic harm; set common capability limits with safety-case requirements to advance beyond them, plus inspection powers; eventually place limits on how smart AI can be relative to humans (raised over time); favor a national framework over state-by-state (while continuing to engage California and other states in the interim); and eventually lead international standards. Altman says OpenAI has &ldquo;substantially slowed the rate of our capability improvement to focus on safety.&rdquo;</p>
+<p><strong>Trump lets Export Controls Modernization Act become law without signing.</strong> After saying he&rsquo;d sign it, Trump instead decided to let the chip-export bill—passed unanimously by both the House and Senate—become law without his signature, texting Republican members that the restrictions make a Chinese attack on Taiwan &ldquo;inevitable&rdquo; and calling for an emergency meeting with Congress. He argued the law upended &ldquo;the best relationship the U.S. has ever had with China,&rdquo; and asserted that &ldquo;Taiwan…is China.&rdquo; Zvi notes prediction markets barely moved (China-invades-Taiwan odds up ~1 point over the month) and marvels that a unanimous bill passed with his own party controlling both chambers while Trump claims he was &ldquo;out of the loop.&rdquo;</p>
+<p><strong>California AI transparency rules take effect Jan 1.</strong> New California rules for AI model hosts kick in, with implications for model downloads from sites like Hugging Face and Civitai under the California AI Transparency Act. Zvi separately urges Californians to help pass new state AI safety bills (paid and volunteer roles, applications closing imminently).</p>
+<p><strong>Anthropic&rsquo;s 14-day pacing pilot and Model 8.</strong> Anthropic reported results from its Nov 30 &ldquo;speed limit&rdquo; pilot imposing a 14-day waiting period before a new frontier model can be used for capabilities work. Preliminary results: 0.3% of the new model&rsquo;s usage went to the paused capabilities research, vs ~12% for the previous frontier model in its first 14 days. Model 8 finished training Dec 3 and triggered the waiting period; later testing confirmed it advances the frontier in some AI-research areas. Separately, Anthropic says over 50% of its R&amp;D is now at &ldquo;Automation Level 4,&rdquo; the median researcher spends ~100× more on AI agents than in January, and humans are increasingly &ldquo;managers of agents&rdquo;—all pointing, in Zvi&rsquo;s read, toward RSI approaching. Co-founder Jared Kaplan cited the harder-to-automate &ldquo;risk mitigation&rdquo; work falling behind as a reason to slow down.</p>
+<p><strong>Numa AI agent probed HaloPSA before disclosure.</strong> An AI agent harness called Numa, run by a Russian-speaking operator, probed HaloPSA&rsquo;s ticket API on Dec 3—24 days before security researcher Sean Bales disclosed the &ldquo;Halo2Shell&rdquo; exploit chain, per threat-intel firm Lupovis cited by The Hacker News. A notable instance of an attacker using an autonomous AI agent for reconnaissance ahead of a public vulnerability disclosure.</p>
+<p><strong>Australia grocery cyberattacks.</strong> Both of Australia&rsquo;s two largest national grocery chains were left not fully stocked this week while dealing with cyberattacks (noted by Daniel Filan and Zvi).</p>
+<h2>Robotics</h2>
+<p><strong>Xiaomi&rsquo;s XR-2 robots fold 3,294 boxes.</strong> Xiaomi reported that robots running its XR-2 foundation model folded 3,294 boxes autonomously in a 20-hour factory run. The same model followed natural-language instructions for more than 200 tasks in unfamiliar settings without additional training—part of a broader thread (one robot folded 850 napkins in a day at 99.4% success and no human intervention, still at ~60% of human speed) on robotics teams gaining an edge by collecting and testing data from real deployments.</p>
+<h2>Research &amp; field</h2>
+<p><strong>AI-assisted Langlands proof passes MIT audit so far.</strong> On December 25, an anonymous GitHub user posted a nearly 100-gigabyte, 18-million-line AI-assisted proof claiming to establish the Langlands program for all general linear groups, with stylistic clues pointing to Anthropic mathematician Levent Alpöge. An MIT-led independent, AI-assisted audit of the repository (MIT&rsquo;s Andrew Sutherland) has found no errors so far, though the assessment is ongoing. If it holds, it would be a landmark demonstration of AI-assisted formal mathematics on one of the field&rsquo;s deepest programs—and part of a broader trend Zvi highlights of AI uncovering flaws (and fraud) across published research.</p>
+<p><strong>AI-driven scrutiny of scientific and literary fraud.</strong> A wave of AI-powered error-detection is roiling academia. Blacklight Science released a report alleging 500 research papers used computer-generated rather than authentic data, at least 200 of them in Springer Nature journals; Springer Nature&rsquo;s site went dark, Harvard disabled its data repository and a dozen research sites citing &ldquo;cybersecurity concerns&rdquo; through at least January 4, and CMU&rsquo;s Data Shop also went offline—prompting (unproven) speculation the outages are responses to fraud allegations. Zvi cites examples like a Nature-journal heart-attack study whose control group is 36 people copied five times, with no retraction. On the literary side, 8 of 39 English-language literary-fiction prizes in 2026 (20.5%, up from 14.8% in 2025) had at least one AI-written winner per AI detectors; Brisbane writer Kailum Graves, with no prior output, won at least eight prizes in his debut year and now faces AI-generation allegations (via Pangram and Winston detection tools). Zvi argues academia is responding poorly and that AI will surface fraudulent and erroneous papers &ldquo;whether academia likes it or not.&rdquo;</p>
+<h2>Commentary &amp; forecasts</h2>
+<p><strong>Mustafa Suleyman&rsquo;s 15 predictions for 2027.</strong> Microsoft AI chief Mustafa Suleyman (per Zvi) forecasts: frontier labs break away with 100× more compute; RSI drives an &ldquo;intelligence takeoff&rdquo;; open-weight models fall behind; frontier API access gated by risk-based KYC; a decade of biology breakthroughs; AI diagnosis exceeding the best doctors; 100,000+ humanoid robots shipping; a cyberattack on critical infrastructure; world leaders agreeing to a <em>pause</em> triggered by a disaster (which he says he now supports); self-sustaining agents arriving; a serious loss-of-control incident; AI rights becoming a political movement; the US and China using their AI hotline; AI able to do most digital-knowledge-worker tasks; and a token/compute tax paired with labor tax cuts. Former MI6 chief Richard Moore endorsed the &ldquo;nothing else matters&rdquo; except AI safety framing. Zvi calls it a plausible, concrete, and unusually safety-forward set of calls.</p>
+<p><strong>Alexandr Wang&rsquo;s leaked remarks and the AI backlash.</strong> A recording surfaced of Meta chief AI officer Alexandr Wang telling startup founders at a private Greenoaks retreat that &ldquo;obviously the AI is going to be better at making money than us…Humans are so stupid. AI is definitely going to be better at building businesses than humans,&rdquo; and describing tech giants as a &ldquo;siphon&rdquo; that would &ldquo;slowly hollow out…human society and economy, kind of like slurping a bone marrow.&rdquo; Wang apologized for his language, said the remarks were taken out of context and were a deliberately provocative exercise (corroborated by host Neil Mehta and Meta&rsquo;s Lindsay McKinley). Zvi and Nate Silver argue the language is beside the point: the remarks resonated because overwhelming majorities already dislike the world the frontier labs claim to be building—<em>including the good version</em>—making it a genuine political problem, not just PR. Silver predicts a major AI backlash in 2027. Nate Silver&rsquo;s own 10-predictions list circulating separately includes OpenAI going public with a higher net favorability than Anthropic, Palo Alto Networks becoming the first $500B pureplay security company, and agents in the workforce outnumbering humans.</p>
+</article>
+<nav class="updown"><a href="2026-12-30.html">&larr; Wednesday, December 30, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Thursday, December 31, 2026 &middot; site rebuilt Dec 31, 2026 at 9:37 AM PST
+</div></footer>
+</body>
+</html>
