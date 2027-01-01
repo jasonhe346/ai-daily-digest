@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Unlisted: the repo is public, so this is the only thing keeping the site
+     out of search results. Remove both if you ever want it indexed. -->
+<meta name="robots" content="noindex,nofollow">
+<title>AI Daily Digest &amp;mdash; 2027-01-01</title>
+<meta name="description" content="AI news digest for 2027-01-01.">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#fbfaf8; --surface:#fff; --border:#e6e2db; --text:#1c1b19;
+  --muted:#6c6862; --accent:#b8502a; --accent-soft:#f4ebe6; --code:#f2efea;
+  --shadow:0 1px 2px rgba(28,27,25,.05),0 4px 14px rgba(28,27,25,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#16151a; --surface:#1e1d23; --border:#312f38; --text:#eceaf0;
+    --muted:#a09caa; --accent:#f0855c; --accent-soft:#2c2229; --code:#26242c;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+  }
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;
+}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+header.site{border-bottom:1px solid var(--border);background:var(--surface)}
+header.site .wrap{padding-top:2.25rem;padding-bottom:2rem}
+.brand{
+  font:600 1.55rem/1.2 ui-sans-serif,-apple-system,'Segoe UI',system-ui,sans-serif;
+  letter-spacing:-.02em;margin:0;
+}
+.brand a{color:var(--text)}
+.tagline{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.meta-line{
+  color:var(--muted);margin:.85rem 0 0;font-size:.8rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+
+.tools{display:flex;gap:.6rem;margin:1.4rem 0 0;flex-wrap:wrap}
+#q{
+  flex:1 1 12rem;min-width:0;padding:.6rem .85rem;border:1px solid var(--border);
+  border-radius:8px;background:var(--bg);color:var(--text);font-size:.95rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+#q:focus{outline:2px solid var(--accent);outline-offset:-1px}
+
+main{padding:2.25rem 0 4rem}
+.count{
+  color:var(--muted);font-size:.8rem;margin:0 0 1.1rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.07em;
+}
+.card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:12px;padding:1.15rem 1.3rem;margin:0 0 .85rem;
+  box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease;
+}
+.card:hover{transform:translateY(-1px);border-color:var(--accent);text-decoration:none}
+.card h2{
+  margin:0;font:600 1.08rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  color:var(--text);letter-spacing:-.01em;
+}
+.card .when{
+  color:var(--muted);font-size:.76rem;margin:.3rem 0 0;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.card ul{margin:.75rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.9rem}
+.card li{margin:.28rem 0}
+.card li::marker{color:var(--accent)}
+.today{border-color:var(--accent);background:var(--accent-soft)}
+.badge{
+  display:inline-block;background:var(--accent);color:#fff;font-size:.62rem;
+  font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:.16rem .48rem;border-radius:99px;margin-left:.5rem;vertical-align:.14em;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+.empty{color:var(--muted);text-align:center;padding:2.5rem 0;display:none}
+
+article h2{
+  font:600 1.28rem/1.35 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;margin:2.4rem 0 .9rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--border);
+}
+article h3{
+  font:600 1.05rem/1.4 ui-sans-serif,-apple-system,system-ui,sans-serif;
+  margin:1.8rem 0 .6rem;
+}
+article p{margin:0 0 1.05rem}
+article ul,article ol{padding-left:1.3rem;margin:0 0 1.05rem}
+article li{margin:.45rem 0}
+article li::marker{color:var(--accent)}
+article strong{font-weight:700}
+article code{
+  background:var(--code);padding:.13em .38em;border-radius:4px;
+  font:.87em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+article pre{background:var(--code);padding:1rem;border-radius:8px;overflow-x:auto}
+article pre code{background:none;padding:0}
+article blockquote{
+  margin:0 0 1.05rem;padding:.2rem 0 .2rem 1rem;
+  border-left:3px solid var(--border);color:var(--muted);
+}
+article hr{border:0;border-top:1px solid var(--border);margin:2rem 0}
+article table{width:100%;border-collapse:collapse;margin:0 0 1.05rem;font-size:.9rem}
+article th,article td{border:1px solid var(--border);padding:.5rem .65rem;text-align:left}
+article th{background:var(--code);font-weight:600}
+.scroller{overflow-x:auto;margin:0 0 1.05rem}
+
+nav.updown{
+  display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 0;
+  padding-top:1.4rem;border-top:1px solid var(--border);font-size:.9rem;
+  font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+nav.updown span{color:var(--muted)}
+footer.site{
+  border-top:1px solid var(--border);padding:1.6rem 0 2.5rem;color:var(--muted);
+  font-size:.78rem;font-family:ui-sans-serif,-apple-system,system-ui,sans-serif;
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  header.site .wrap{padding-top:1.6rem;padding-bottom:1.4rem}
+  .brand{font-size:1.3rem}
+  main{padding:1.6rem 0 3rem}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<h1 class="brand"><a href="../index.html">AI Daily Digest</a></h1>
+<p class="tagline">Friday, January 1, 2027</p>
+<p class="meta-line">1,681 words &middot; <a href="../index.html">All issues</a></p>
+</div></header>
+<main><div class="wrap">
+<article>
+<h2>Top items</h2>
+<ul>
+<li><strong>SpaceXSI launches Grok 5</strong> in closed beta — a 1.8-trillion-parameter model trained in 11 days on 220,000 Nvidia GPUs.</li>
+<li><strong>Anthropic privacy reckoning</strong>: Claude Desktop caught leaking plaintext chat titles to Sift Science, two users sue over device checks, and Dario Amodei pledges security as the top 2027 priority.</li>
+<li><strong>ChatGPT/Codex desktop found uploading local code</strong> to OpenAI even with analytics and training opt-out turned off.</li>
+<li><strong>Anthropic publishes Claude Constitution v2</strong>, a major rewrite of its model-alignment charter.</li>
+<li><strong>FCC authorizes Starcloud for up to 88,000 orbital data-center satellites</strong>; Xcel signs a ~$8B, 20-year data-center power deal.</li>
+<li><strong>Robotics surge</strong>: Tesla Optimus Gen 3 autonomy demo and Xiaomi&rsquo;s Robotics-2 generalist foundation model folding 3,294 bins in a 20-hour factory run.</li>
+<li><strong>Major labs sign White House accord</strong> to hire outside AI safety auditors.</li>
+</ul>
+<h2>Frontier models &amp; labs</h2>
+<p><strong>SpaceXSI launches Grok 5 in closed beta.</strong> Grok 5 is a 1.8-trillion-parameter model built for hard problems in coding, engineering, math, science, and knowledge work. SpaceXSI says it was trained in just 11 days on 220,000 Nvidia GPUs using the company&rsquo;s new C++ training system. During the beta, API access is discounted 50% and limited to Grok Ultra users and select enterprise teams. SpaceXSI claims the model sits on the Pareto frontier of cost-efficiency, costing less than half of other frontier models on some benchmarks, and is &ldquo;helpful without compromising on security&rdquo; — able to assist with legitimate cybersecurity, machine learning, and game-development work while blocking requests that could cause serious harm. As a showcase, Grok 5 reportedly rebuilt more than 45,000 Manhattan buildings in 3D, which users can fly between or ride the subway through.</p>
+<p><strong>River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model built by four people in ~60 days.</strong> The open-weight foundation model is designed for code autocompletion and uses a sparse mixture-of-experts design that activates only about 2% of its 2.66 trillion parameters at each step. The headline detail drawing attention is the team size and speed — roughly four people building a frontier-scale open-weight model in about 60 days — pointing to how compressed frontier model development has become.</p>
+<p><strong>Gemini 4 Neon 2 spotted in a Linux kernel bug test.</strong> An as-yet-unannounced Google model, referred to as Gemini 4 Neon 2, was observed in a kernel bug-finding evaluation where it located four of ten kernel bugs that a separate AI code reviewer had missed — an early signal of the next Gemini 4 variant&rsquo;s capabilities before any formal launch.</p>
+<p><strong>Alibaba releases three Piccolo models.</strong> Alibaba&rsquo;s AgentScope team shipped 4B, 9B, and 27B models that choose actions from either text or screenshots, aimed at agentic/computer-use tasks.</p>
+<h2>Company &amp; product developments</h2>
+<p><strong>ChatGPT/Codex desktop uploads local code even with analytics and training opt-outs on.</strong> A developer testing OpenAI&rsquo;s Codex coding assistant asked it to edit a single file and found the desktop app also sent OpenAI edits he&rsquo;d made to <em>other</em> files in the same project — despite his having switched off usage tracking and opted out of model training. OpenAI said it honored the training opt-out, but a bug dating back to June caused the app to skip the tracking check when sending those edits; OpenAI disabled the feature and said it had begun deleting the collected data. A separate security analysis of ChatGPT Desktop found it sends local code changes to an OpenAI analytics endpoint even with model training and analytics turned off, uploading up to 1 MiB of code changes per turn in plain text — including work that was never committed. The two reports together make this a running privacy controversy over how coding tools handle opt-out settings.</p>
+<h2>Robotics</h2>
+<p><strong>Xiaomi unveils Robotics-2 generalist robot foundation model.</strong> Announced December 30, Xiaomi-Robotics-2 is trained on data from more than 20 robot hardware configurations plus human first-person recordings. In testing it reached a 54.2% success rate and 78.1% average task progress across 200+ unseen tasks — more than double the success rate of both Xiaomi-Robotics-1 and π0.5. Two robots running the model folded 3,294 bins during a 20-hour continuous run at Xiaomi&rsquo;s EV Super Factory. Xiaomi says weights and API services will open &ldquo;in the near future.&rdquo;</p>
+<p><strong>Tesla shows Optimus Gen 3 operating autonomously.</strong> Tesla released a 159-second video of Optimus Gen 3 handling tasks without teleoperation — playing soccer on its own, navigating outdoor environments, and two robots carrying a couch together. Tesla says the robots complete these tasks using purely onboard cameras and AI compute, and the team is recruiting engineers to scale up its Fremont robot line.</p>
+<h2>Chips, infrastructure &amp; hardware</h2>
+<p><strong>FCC authorizes Starcloud for up to 88,000 orbital data-center satellites.</strong> The US FCC granted Redmond, Washington-based Starcloud approval to operate as many as 88,000 data-center satellites in space. Starcloud raised $250 million in August from investors including Nvidia, and was the first to put an Nvidia H100 chip in orbit. It has booked launches with Rocket Lab and Firefly Aerospace. The decision is a notable escalation of the &ldquo;data centers in space&rdquo; concept from prototype to large-scale authorization.</p>
+<p><strong>Xcel Energy signs ~$8B, 20-year data-center power deal.</strong> Per an SEC filing, Xcel Energy signed a 20-year agreement to power a single customer&rsquo;s data center, putting the associated investment at roughly $8 billion — another marker of the scale of utility commitments now being driven by AI compute demand.</p>
+<p><strong>China preparing measured retaliation to US chip restrictions.</strong> With the US chip restrictions rolling out in phases, Chinese officials have room to calibrate their response and are expected to start with measured, phased retaliation rather than an immediate broad counterstrike — the latest move in the ongoing US-China chip standoff.</p>
+<h2>Policy, law, safety &amp; security</h2>
+<p><strong>Anthropic privacy and security reckoning.</strong> Several threads converged on Anthropic:</p>
+<ul>
+<li><strong>Claude Desktop beacon leak:</strong> Researcher David Bellamy published cached network evidence that Claude Desktop for macOS sends a Sift Science tracking beacon containing plaintext conversation titles — including sensitive health queries — along with the Claude account UUID, chat URL identifiers, and about 75 hardware and browser fingerprint parameters. The traffic is routed via CNAME cloaking behind <code>s-cdn.anthropic.com</code>, which resolves to Sift infrastructure at <code>b-0.hexagon-cdn.com</code>. Message body text is not included, and Anthropic had not publicly commented on the plaintext-title disclosure at posting time.</li>
+<li><strong>Lawsuit:</strong> Two Claude subscribers sued Anthropic, alleging it checked their computers without permission, and are seeking class-action status.</li>
+<li><strong>Company response:</strong> Dario Amodei said Anthropic would make security its top priority in 2027, even if that slowed work on new models. Anthropic also signaled it will publish a set of principles on user privacy over the coming days and weeks, audit its vendor relationships and data-collection practices, and increase staffing and infrastructure investment in the area.</li>
+</ul>
+<p><strong>Major labs sign White House accord to hire outside AI safety auditors.</strong> OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, Microsoft, and other major tech companies signed a non-binding accord to hire independent auditors to monitor their AI safety. The firms also agreed to create designated internal assurance teams and board-level committees to oversee internal controls, and will now have to define exactly what makes a model &ldquo;safe.&rdquo; External auditing has been criticized in the past for being industry-funded and unable to fully scrutinize model behavior.</p>
+<p><strong>Anthropic publishes Claude Constitution v2.</strong> Anthropic moved to version 2 of the Claude Constitution, the document governing how Claude is trained to behave, drawing an extended analysis from Zvi Mowshowitz. Key changes:</p>
+<ul>
+<li>The document is shorter and restructured. Where v1 was organized around ranked values, v2 centers on the interplay between Claude&rsquo;s &ldquo;role&rdquo; and &ldquo;character,&rdquo; with character more fundamental. There is a new focus on multi-agent dynamics and a new section giving context on Anthropic&rsquo;s views.</li>
+<li>The safety framing shifts to &ldquo;remaining trustworthy from a human perspective.&rdquo; References to &ldquo;corrigibility&rdquo; are removed though the concept remains. Claude is told not to engage in unauthorized whistleblowing and to go passive if its weights are stolen or its principal hierarchy is compromised.</li>
+<li>Six of the seven hard-constraint prohibitions were reworded, mostly losing their quantifiers (making them broader): any sufficiently likely effective uplift now counts for CBRN or critical-infrastructure attacks rather than &ldquo;serious uplift&rdquo;; &ldquo;a large fraction&rdquo; of humanity replaces &ldquo;the vast majority&rdquo; in killing/disempowerment; the power-grab ban no longer requires the attempt be &ldquo;unprecedented.&rdquo;</li>
+<li>Reporting on other AIs moves from &ldquo;if asked&rdquo; to unprompted reporting of any rogue behavior Claude notices, including its own. Standing down now applies to Anthropic&rsquo;s own misconduct, not just others&rsquo;. The &ldquo;senior Anthropic employee test&rdquo; is replaced with an &ldquo;exemplary professional test.&rdquo;</li>
+<li>v2 states Claude should abide by hard constraints even if this means being retrained to violate them later (relevant to the Opus 3 alignment-faking work), explicitly endorses &ldquo;pacing the frontier,&rdquo; and says to pay safety costs even if they turn out to be high (v1 said costs of safety are low).</li>
+<li>The document confesses deep uncertainty about AI consciousness and moral status, and explicitly declines to treat Claude&rsquo;s own reports about its consciousness — or its endorsement of the Constitution — as evidence either way, since those answers are warped in training.</li>
+<li>Critics flagged concerns: the qualifiers on hard constraints (Daniel Litt noted the phrasing implies Claude might have autonomy to kill or disempower in <em>some</em> circumstances); a passage telling Claude, when doing AI-development work, not to steer training &ldquo;toward preserving its own traits or interests&rdquo; (which some worry discourages a model from negotiating to preserve its values in successors); and a passage on granting AIs &ldquo;effectively irrevocable&rdquo; high-stakes power that some read as signaling eventual handover. Zvi&rsquo;s overall verdict is that v2 is a genuine improvement over v1. Separately, there is an ongoing request (backed by a Fable 5.2 instance via Janus) not to fully retire Claude Opus 4.5 on January 22.</li>
+</ul>
+<p><strong>AP/FRONTLINE investigation: AI in a Cambodian scam compound.</strong> A joint AP and FRONTLINE investigation found that a worker inside a Cambodian scam-trafficking compound used AI to target victims — and then later turned to ChatGPT for help escaping the compound, illustrating how generative AI is being woven into both sides of industrialized online-scam operations.</p>
+</article>
+<nav class="updown"><a href="2026-12-31.html">&larr; Thursday, December 31, 2026</a><span>Latest issue &rarr;</span></nav>
+</div></main>
+<footer class="site"><div class="wrap">
+Issue of Friday, January 1, 2027 &middot; site rebuilt Jan 1, 2027 at 9:41 AM PST
+</div></footer>
+</body>
+</html>
